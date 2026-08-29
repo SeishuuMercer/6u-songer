@@ -1,3 +1,11 @@
+/* GENERAL */
+.hidden {
+    display: none;
+}
+
+
+
+/* AUDIO-PLAYER */
 input[type="range"] {
     accent-color: black;
 }
@@ -30,8 +38,4 @@ input[type="range"]#volume-slider::before {
     border-radius: 50%;
     aspect-ratio: 1/1;
     align-items: center;
-}
-
-.hidden {
-    display: none;
 }
