@@ -7,13 +7,15 @@ const muteButton = document.getElementById('mute-button');
 const backButton = document.getElementById('back10s-button');
 const forwButton = document.getElementById('forw10s-button');
 const stopButton = document.getElementById('stop-button');
+const extraTimeButton = document.getElementById('extraTime');
 const playIcon = playButton.querySelector('#play-icon');
 const pauseIcon = playButton.querySelector('#pause-icon');
 const volumeIcon = muteButton.querySelector('#volume-icon');
 const muteIcon = muteButton.querySelector('#mute-icon');
 let playState = 'pause';
 let muteState = 'unmute';
-let extraTime = false;
+let isFullDuration = false;
+let totalDuration = 30.01;
 
 // I was using this a lot of times, so I got it out of the event listener and created a variable
 const pauseAudio = () => {
@@ -27,6 +29,7 @@ const pauseAudio = () => {
 // toggles between play and pause when icon is clicked
 playButton.addEventListener('click', () => {
     if (playState === 'pause') {
+        if (audio.currentTime >= totalDuration) {audio.currentTime = 0}
         audio.play();
         playState = 'play';
         pauseIcon.classList.remove("hidden");
@@ -68,6 +71,13 @@ volumeSlider.addEventListener('input', (e) => {
     showRangeProgress(e.target);
 });
 
+extraTimeButton.addEventListener('click', () => {
+    isFullDuration = true;
+    totalDuration = audio.duration;
+    extraTimeButton.setAttribute("disabled", ""); // Reactivar: extraTimeButton.removeAttribute("disabled");
+    displayDuration();
+    setSliderMax();
+})
 
 
 /* FUNCTIONALITY OF THE AUDIO PLAYER (MOST OF IT) */
@@ -85,11 +95,11 @@ const calculateTime = (secs) => {
 }
 
 const displayDuration = () => {
-    durationContainer.textContent = calculateTime(audio.duration);
+    durationContainer.textContent = calculateTime(totalDuration);
 }
 
 const setSliderMax = () => {
-    seekSlider.max = Math.floor(audio.duration);
+    seekSlider.max = Math.floor(totalDuration);
 }
 
 const updateSliderToCurrentTime = () => {
@@ -98,7 +108,7 @@ const updateSliderToCurrentTime = () => {
 }
 
 const whilePlaying = () => {
-    if (audio.currentTime === audio.duration) { // end of audio
+    if (audio.currentTime >= totalDuration) { // end of audio
         console.log("FIN");
         pauseAudio();
         return;
@@ -109,12 +119,16 @@ const whilePlaying = () => {
 }
 
 if (audio.readyState > 0) {
+    if (isFullDuration) {
+        totalDuration = audio.duration
+    } else {totalDuration = audio.duration / 2}
     displayDuration();
     setSliderMax();
 } else {
     audio.addEventListener('loadedmetadata', () => {
-        audio.duration = 30;
-        console.log(audio.duration);
+        if (isFullDuration) {
+            totalDuration = audio.duration
+        } else {totalDuration = audio.duration / 2}
         displayDuration();
         setSliderMax();
     });
