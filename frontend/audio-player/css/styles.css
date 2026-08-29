@@ -1,0 +1,37 @@
+input[type="range"] {
+    accent-color: black;
+}
+input[type="range"]#seek-slider::before {
+    position: absolute;
+    content: "";
+    top: 8px;
+    left: 0;
+    width: var(--seek-before-width);
+    height: 3px;
+    background-color: #007db5;
+    cursor: pointer;
+}
+input[type="range"]#volume-slider::before {
+    position: absolute;
+    content: "";
+    top: 12px;
+    left: 0;
+    width: var(--volume-before-width);
+    height: 3px;
+    background-color: #7c00b5;
+    cursor: pointer;
+}
+
+#audio-player-container > button {
+    width: 30px;
+    color: white;
+    background-color: #222;
+    border: 1px solid white;
+    border-radius: 50%;
+    aspect-ratio: 1/1;
+    align-items: center;
+}
+
+.hidden {
+    display: none;
+}
