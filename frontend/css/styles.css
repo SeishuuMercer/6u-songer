@@ -30,6 +30,9 @@ input[type="range"]#volume-slider::before {
     cursor: pointer;
 }
 
+#audio-player-container {
+    user-select: none;
+}
 #audio-player-container > button {
     width: 30px;
     color: white;
@@ -38,4 +41,8 @@ input[type="range"]#volume-slider::before {
     border-radius: 50%;
     aspect-ratio: 1/1;
     align-items: center;
+    cursor:pointer;
+}
+#audio-player-container > button:disabled {
+    opacity: 50%;
 }

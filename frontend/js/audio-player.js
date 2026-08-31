@@ -168,8 +168,11 @@ forwButton.addEventListener('click', () => {
 });
 
 // stop ⏹
-stopButton.addEventListener('click', () => {
+export function stopSong() {
     pauseAudio();
     audio.currentTime = 0;
     updateSliderToCurrentTime();
+}
+stopButton.addEventListener('click', () => {
+    stopSong();
 });
