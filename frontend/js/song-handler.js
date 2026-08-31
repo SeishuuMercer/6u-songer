@@ -1,9 +1,12 @@
 import { stopSong } from "./audio-player.js";
+import { renderSongInfo } from "./render.js";
 
 const audioPlayerContainer = document.getElementById('audio-player-container');
 const startGameButton = document.getElementById('start-game');
 const newSongButton = document.getElementById('new-song');
 const audioElement = document.getElementById('audio-element');
+const infoButtons = document.getElementsByClassName('info-button');
+const infoContainer = document.getElementById('info-container');
 let songsJson = [];
 let disableableButtons = [];
 let actualSong = {};
@@ -16,7 +19,7 @@ Array.from(audioPlayerContainer.children).forEach(element => {
 
 function getRandomInt(max) {return Math.floor(Math.random()*max)};
 
-// Deshabilitar/Habilitar botones e inputs
+// Disable/Enable song buttons and inputs
 function disableButtons() {
     disableableButtons.forEach(button => {
         button.setAttribute("disabled", "");
@@ -28,13 +31,14 @@ function enableButtons() {
     });
 }
 
-// Cargar audio de la canción
+// Change song audio
 function changeAudio() {
     stopSong();
     audioElement.src = `/static/assets/songs/offline/${actualSong.id}.mp3`;
 }
 
-/* CARGAR NUEVA CANCIÓN */
+
+/* LOAD NEW SONG */
 function loadNewSong() {
     // Categoría aleatoria
     const category = songsJson[getRandomInt(songsJson.length)];
@@ -44,9 +48,12 @@ function loadNewSong() {
     console.log("song:"); console.log(song); console.log("");
     actualSong = song;
     changeAudio();
+    renderSongInfo(actualSong);
+    updateButtonsListener();
 }
 
-/* IMPORTAR ARCHIVOS JSON */
+
+/* IMPORT JSON FILES */
 startGameButton.addEventListener('click', () => {
     disableButtons();
     fetch("/static/assets/songs/offline.json")
@@ -62,3 +69,15 @@ startGameButton.addEventListener('click', () => {
 newSongButton.addEventListener('click', () => {
     loadNewSong();
 });
+
+
+/* HANDLE INFO BUTTONS */
+function updateButtonsListener() {
+    Array.from(infoButtons).forEach(button => {
+        button.addEventListener('click', () => {
+            button.classList.add("hidden");
+        })
+    });
+}
+// for tests:
+updateButtonsListener();

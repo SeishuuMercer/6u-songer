@@ -1,0 +1,99 @@
+export function createSongInfo(song) {
+
+    // Container
+    const info = document.createElement("div");
+    info.id = "info-container";
+
+    // Image (Thumbnail)
+    const thumbContainer = document.createElement("div");
+    thumbContainer.classList.add("info-attribute");
+    thumbContainer.id = "info-thumb-container";
+    info.appendChild(thumbContainer);
+
+    const thumbButton = document.createElement("button");
+    thumbButton.classList.add("info-button");
+    thumbButton.id = "info-thumb-button";
+    thumbButton.textContent = "Imagen";
+    thumbContainer.appendChild(thumbButton);
+
+    const thumb = document.createElement("img");
+    thumb.classList.add("info-element");
+    thumb.id = "info-thumb";
+    thumb.src = song.thumbnail;
+    thumbContainer.appendChild(thumb);
+
+    // Title
+    const titleContainer = document.createElement("div");
+    titleContainer.classList.add("info-attribute");
+    titleContainer.id = "info-title-container";
+    info.appendChild(titleContainer);
+
+    const titleButton = document.createElement("button");
+    titleButton.classList.add("info-button");
+    titleButton.id = "info-title-button";
+    titleButton.textContent = "Título";
+    titleContainer.appendChild(titleButton);
+
+    const title = document.createElement("p");
+    title.classList.add("info-element");
+    title.id = "info-title";
+    title.textContent = song.title;
+    titleContainer.appendChild(title);
+
+    // Artist
+    const artistContainer = document.createElement("div");
+    artistContainer.classList.add("info-attribute");
+    artistContainer.id = "info-artist-container";
+    info.appendChild(artistContainer);
+
+    const artistButton = document.createElement("button");
+    artistButton.classList.add("info-button");
+    artistButton.id = "info-artist-button";
+    artistButton.textContent = "Artista";
+    artistContainer.appendChild(artistButton);
+
+    const artist = document.createElement("p");
+    artist.classList.add("info-element");
+    artist.id = "info-artist";
+    artist.textContent = song.artist;
+    artistContainer.appendChild(artist);
+
+    // Album
+    const albumContainer = document.createElement("div");
+    albumContainer.classList.add("info-attribute");
+    albumContainer.id = "info-album-container";
+    info.appendChild(albumContainer);
+
+    const albumButton = document.createElement("button");
+    albumButton.classList.add("info-button");
+    albumButton.id = "info-album-button";
+    albumButton.textContent = "Álbum";
+    albumContainer.appendChild(albumButton);
+
+    const album = document.createElement("p");
+    album.classList.add("info-element");
+    album.id = "info-album";
+    album.textContent = song.album;
+    albumContainer.appendChild(album);
+
+    // Year
+    const yearContainer = document.createElement("div");
+    yearContainer.classList.add("info-attribute");
+    yearContainer.id = "info-year-container";
+    info.appendChild(yearContainer);
+
+    const yearButton = document.createElement("button");
+    yearButton.classList.add("info-button");
+    yearButton.id = "info-year-button";
+    yearButton.textContent = "Año";
+    yearContainer.appendChild(yearButton);
+
+    const year = document.createElement("p");
+    year.classList.add("info-element");
+    year.id = "info-year";
+    year.textContent = song.year;
+    yearContainer.appendChild(year);
+
+    console.log(info);
+    return info;
+}
