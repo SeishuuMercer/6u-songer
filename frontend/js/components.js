@@ -4,24 +4,6 @@ export function createSongInfo(song) {
     const info = document.createElement("div");
     info.id = "info-container";
 
-    // Image (Thumbnail)
-    const thumbContainer = document.createElement("div");
-    thumbContainer.classList.add("info-attribute");
-    thumbContainer.id = "info-thumb-container";
-    info.appendChild(thumbContainer);
-
-    const thumbButton = document.createElement("button");
-    thumbButton.classList.add("info-button");
-    thumbButton.id = "info-thumb-button";
-    thumbButton.textContent = "Imagen";
-    thumbContainer.appendChild(thumbButton);
-
-    const thumb = document.createElement("img");
-    thumb.classList.add("info-element");
-    thumb.id = "info-thumb";
-    thumb.src = song.thumbnail;
-    thumbContainer.appendChild(thumb);
-
     // Title
     const titleContainer = document.createElement("div");
     titleContainer.classList.add("info-attribute");
@@ -57,6 +39,26 @@ export function createSongInfo(song) {
     artist.id = "info-artist";
     artist.textContent = song.artist;
     artistContainer.appendChild(artist);
+
+    // Image (Thumbnail)
+    const thumbContainer = document.createElement("div");
+    thumbContainer.classList.add("info-attribute");
+    thumbContainer.id = "info-thumb-container";
+    info.appendChild(thumbContainer);
+
+    const thumbButton = document.createElement("button");
+    thumbButton.classList.add("info-button");
+    thumbButton.id = "info-thumb-button";
+    thumbButton.textContent = "Mostrar todo";
+    thumbContainer.appendChild(thumbButton);
+
+    const thumb = document.createElement("img");
+    thumb.classList.add("info-element");
+    thumb.id = "info-thumb";
+    thumb.src = song.thumbnail;
+    thumb.title = song.album;
+    thumb.alt = song.album;
+    thumbContainer.appendChild(thumb);
 
     // Album
     const albumContainer = document.createElement("div");

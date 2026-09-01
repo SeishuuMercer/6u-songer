@@ -6,7 +6,6 @@ const startGameButton = document.getElementById('start-game');
 const newSongButton = document.getElementById('new-song');
 const audioElement = document.getElementById('audio-element');
 const infoButtons = document.getElementsByClassName('info-button');
-const infoContainer = document.getElementById('info-container');
 let songsJson = [];
 let disableableButtons = [];
 let actualSong = {};
@@ -76,7 +75,12 @@ function updateButtonsListener() {
     Array.from(infoButtons).forEach(button => {
         button.addEventListener('click', () => {
             button.classList.add("hidden");
-        })
+
+            // Botón global (Mostrar todo)
+            if (button.id === "info-thumb-button") {
+                Array.from(infoButtons).forEach(button => {button.classList.add("hidden");});
+            }
+        });
     });
 }
 // for tests:

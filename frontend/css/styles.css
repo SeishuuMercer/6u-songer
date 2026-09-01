@@ -1,6 +1,15 @@
 /* BASIC */
 :root {
-    --bg-color: light-dark(#fff, #111);
+    --dark-yellow: rgb(100,100,50);
+    --dark-red: rgb(100,50,50);
+    --dark-green: rgb(50,100,50);
+    --dark-blue: rgb(50,50,100);
+    --dark-purple: rgb(100,50,100);
+    --light-yellow: rgb(245, 245, 215);
+    --light-red: rgb(245,215,215);
+    --light-green: rgb(215,245,215);
+    --light-blue: rgb(215,215,245);
+    --light-purple: rgb(245,215,245);
 }
 
 * {
@@ -22,7 +31,7 @@
 input[type="range"] {
     accent-color: black;
 }
-input[type="range"]#seek-slider::before {
+/*input[type="range"]#seek-slider::before {
     position: absolute;
     content: "";
     top: 8px;
@@ -41,7 +50,7 @@ input[type="range"]#volume-slider::before {
     height: 3px;
     background-color: #7c00b5;
     cursor: pointer;
-}
+}*/
 
 #audio-player-container {
     user-select: none;
@@ -63,48 +72,110 @@ input[type="range"]#volume-slider::before {
 }
 
 
+
 /* SONG INFO */
-.info-attribute {
-    position: relative;
+#song-info-container {
+    height: 250px;
+}
+
+#info-container {
+    border: 1px solid black;
+    height: 100%;
+    aspect-ratio: 3 / 1;
     display: flex;
-    width: 250px;
-    height: 50px;
-    margin: 10px;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-content: center;
     justify-content: center;
 }
 
+.info-attribute {
+    position: relative;
+    display: flex;
+    width: 31%;
+    height: 41%;
+    margin: 1%;
+    justify-content: center;
+    align-items: center;
+}
+
 #info-thumb-container {
-    height: 250px;
+    height: 90%;
     aspect-ratio: 1/1;
+}
+
+#info-thumb {
+    border: none;
 }
 
 .info-button {
     position: absolute;
     background-color: #444;
-    color: #ddd;
+    color: #eee;
     width: 100%;
     height: 100%;
     font-weight: bold;
-    font-size: larger;
+    font-size: 1.5em;
     z-index: 2;
 }
 .info-button:hover {
     background-color: #333;
     width: 105%;
     height: 105%;
+    font-size: 1.6em;
 }
 .info-button:focus {
-    background-color: #222;
+    width: 103%;
+    height: 103%;
+    font-size: 1.55em;
 }
 
 .info-element {
     position: absolute;
     display: flex;
-    border: 1px solid black;
+    /* border: 5px solid black; */
+    border-radius: 15px;
     width: 95%;
     height: 95%;
     text-align: center;
     align-items: center;
     justify-content: center;
+    font-weight: bold;
     z-index: 1;
+}
+
+/* #info-thumb-button {
+    background-color: var(--dark-yellow);
+}
+#info-thumb {
+    border-color: var(--dark-yellow);
+    background-color: var(--light-yellow);
+} */
+#info-title-button {
+    background-color: var(--dark-red);
+}
+#info-title {
+    border-color: var(--dark-red);
+    background-color: var(--light-red);
+}
+#info-artist-button {
+    background-color: var(--dark-green);
+}
+#info-artist {
+    border-color: var(--dark-green);
+    background-color: var(--light-green);
+}
+#info-album-button {
+    background-color: var(--dark-blue);
+}
+#info-album {
+    border-color: var(--dark-blue);
+    background-color: var(--light-blue);
+}
+#info-year-button {
+    background-color: var(--dark-yellow);
+}
+#info-year {
+    border-color: var(--dark-yellow);
+    background-color: var(--light-yellow);
 }
