@@ -1,15 +1,17 @@
 /* BASIC */
 :root {
-    --dark-yellow: rgb(100,100,50);
-    --dark-red: rgb(100,50,50);
-    --dark-green: rgb(50,100,50);
-    --dark-blue: rgb(50,50,100);
-    --dark-purple: rgb(100,50,100);
-    --light-yellow: rgb(245, 245, 215);
     --light-red: rgb(245,215,215);
+    --light-yellow: rgb(245, 245, 215);
     --light-green: rgb(215,245,215);
     --light-blue: rgb(215,215,245);
-    --light-purple: rgb(245,215,245);
+    --dark-red: rgb(100,50,50);
+    --dark-yellow: rgb(100,100,50);
+    --dark-green: rgb(50,100,50);
+    --dark-blue: rgb(50,50,100);
+    --darker-red: rgb(90,45,45);
+    --darker-yellow: rgb(90,90,45);
+    --darker-green: rgb(45,90,45);
+    --darker-blue: rgb(45,45,90);
 }
 
 * {
@@ -120,14 +122,14 @@ input[type="range"]#volume-slider::before {
 }
 .info-button:hover {
     background-color: #333;
-    width: 105%;
-    height: 105%;
+    width: 102%;
+    height: 102%;
     font-size: 1.6em;
 }
 .info-button:focus {
-    width: 103%;
-    height: 103%;
-    font-size: 1.55em;
+    width: 100%;
+    height: 100%;
+    font-size: 1.5em;
 }
 
 .info-element {
@@ -144,38 +146,40 @@ input[type="range"]#volume-slider::before {
     z-index: 1;
 }
 
-/* #info-thumb-button {
-    background-color: var(--dark-yellow);
-}
-#info-thumb {
-    border-color: var(--dark-yellow);
-    background-color: var(--light-yellow);
-} */
+
 #info-title-button {
     background-color: var(--dark-red);
 }
+#info-title-button:hover {
+    background-color: var(--darker-red);
+}
 #info-title {
-    border-color: var(--dark-red);
     background-color: var(--light-red);
 }
 #info-artist-button {
     background-color: var(--dark-green);
 }
+#info-artist-button:hover {
+    background-color: var(--darker-green);
+}
 #info-artist {
-    border-color: var(--dark-green);
     background-color: var(--light-green);
 }
 #info-album-button {
     background-color: var(--dark-blue);
 }
+#info-album-button:hover {
+    background-color: var(--darker-blue);
+}
 #info-album {
-    border-color: var(--dark-blue);
     background-color: var(--light-blue);
 }
 #info-year-button {
     background-color: var(--dark-yellow);
 }
+#info-year-button:hover {
+    background-color: var(--darker-yellow);
+}
 #info-year {
-    border-color: var(--dark-yellow);
     background-color: var(--light-yellow);
 }
