@@ -1,3 +1,5 @@
+import { updateVisualPlayerProgress } from "./visual-players.js";
+
 const audioPlayerContainer = document.getElementById('audio-player-container');
 const playButton = document.getElementById('play-button');
 const seekSlider = document.getElementById('seek-slider');
@@ -14,7 +16,7 @@ const volumeIcon = muteButton.querySelector('#volume-icon');
 const muteIcon = muteButton.querySelector('#mute-icon');
 let playState = 'pause';
 let muteState = 'unmute';
-let isFullDuration = false;
+export let isFullDuration = false;
 let totalDuration = 30.01;
 
 // I was using this a lot of times, so I got it out of the event listener and created a variable
@@ -59,6 +61,7 @@ muteButton.addEventListener('click', () => {
 const showRangeProgress = (rangeInput) => {
     if (rangeInput === seekSlider) {
         audioPlayerContainer.style.setProperty('--seek-before-width', rangeInput.value / rangeInput.max * 100 + '%');
+        updateVisualPlayerProgress("moving-seek-slider");
     } else {
     audioPlayerContainer.style.setProperty('--volume-before-width', rangeInput.value / rangeInput.max * 100 + '%');
     }
@@ -77,6 +80,7 @@ extraTimeButton.addEventListener('click', () => {
     extraTimeButton.setAttribute("disabled", ""); // Reactivar: extraTimeButton.removeAttribute("disabled");
     displayDuration();
     setSliderMax();
+    updateVisualPlayerProgress();
 })
 
 
@@ -114,6 +118,7 @@ const whilePlaying = () => {
         return;
     }
     updateSliderToCurrentTime();
+    updateVisualPlayerProgress();
     audioPlayerContainer.style.setProperty('--seek-before-width', `${(seekSlider.value / seekSlider.max) * 100}%`);
     rAF = requestAnimationFrame(whilePlaying);
 }
@@ -124,6 +129,7 @@ if (audio.readyState > 0) {
     } else {totalDuration = audio.duration / 2}
     displayDuration();
     setSliderMax();
+    updateVisualPlayerProgress();
 } else {
     audio.addEventListener('loadedmetadata', () => {
         if (isFullDuration) {
@@ -131,6 +137,7 @@ if (audio.readyState > 0) {
         } else {totalDuration = audio.duration / 2}
         displayDuration();
         setSliderMax();
+        updateVisualPlayerProgress();
     });
 }
 
@@ -161,10 +168,12 @@ volumeSlider.addEventListener('input', (e) => {
 backButton.addEventListener('click', () => {
     audio.currentTime -= 10;
     updateSliderToCurrentTime();
+    updateVisualPlayerProgress();
 });
 forwButton.addEventListener('click', () => {
     audio.currentTime += 10;
     updateSliderToCurrentTime();
+    updateVisualPlayerProgress();
 });
 
 // stop ⏹
@@ -172,6 +181,7 @@ export function stopSong() {
     pauseAudio();
     audio.currentTime = 0;
     updateSliderToCurrentTime();
+    updateVisualPlayerProgress();
 }
 stopButton.addEventListener('click', () => {
     stopSong();
