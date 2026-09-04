@@ -17,7 +17,7 @@ const muteIcon = muteButton.querySelector('#mute-icon');
 let playState = 'pause';
 let muteState = 'unmute';
 export let isFullDuration = false;
-let totalDuration = 30.01;
+let totalDuration = 30.05;
 
 // I was using this a lot of times, so I got it out of the event listener and created a variable
 const pauseAudio = () => {
@@ -123,23 +123,32 @@ const whilePlaying = () => {
     rAF = requestAnimationFrame(whilePlaying);
 }
 
-if (audio.readyState > 0) {
+
+/* WHEN A NEW SONG IS LOADED */
+const newSongButton = document.getElementById('new-song');
+newSongButton.addEventListener('click', () => {
+    isFullDuration = false;
+    newSongLoaded();
+});
+
+function newSongLoaded() {
     if (isFullDuration) {
         totalDuration = audio.duration
     } else {totalDuration = audio.duration / 2}
     displayDuration();
     setSliderMax();
     updateVisualPlayerProgress();
+}
+
+if (audio.readyState > 0) {
+    newSongLoaded();
 } else {
     audio.addEventListener('loadedmetadata', () => {
-        if (isFullDuration) {
-            totalDuration = audio.duration
-        } else {totalDuration = audio.duration / 2}
-        displayDuration();
-        setSliderMax();
-        updateVisualPlayerProgress();
+        newSongLoaded();
     });
 }
+
+
 
 seekSlider.addEventListener('input', () => {
     currentTimeContainer.textContent = calculateTime(seekSlider.value);

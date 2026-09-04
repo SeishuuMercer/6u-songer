@@ -1,8 +1,8 @@
 import { isFullDuration } from "./audio-player.js";
+import { cassetteContainer } from "./render.js";
 
 const audio = document.querySelector('audio');
 const seekSlider = document.getElementById('seek-slider');
-const cassetteContainer = document.getElementById('cassette-container');
 
 export function updateVisualPlayerProgress(trigger="audio-progress", isFullDur=isFullDuration) {
     // GLOBAL PREPARATION
@@ -25,5 +25,7 @@ export function updateVisualPlayerProgress(trigger="audio-progress", isFullDur=i
     if (cassetteContainer) {
         cassetteContainer.style.setProperty('--tape-left-progress', Math.round((18 + (current / total * 24)) * 10) / 10 + '%');
         cassetteContainer.style.setProperty('--tape-right-progress', Math.round((42 - (current / total * 24)) * 10) / 10 + '%');
+        const degrees = Math.round((current / total * 500000) / 100);
+        cassetteContainer.style.setProperty('--reel-rotation', degrees + 'deg');
     }
 }

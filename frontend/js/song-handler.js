@@ -1,5 +1,7 @@
 import { stopSong } from "./audio-player.js";
 import { renderSongInfo } from "./render.js";
+import { renderCassette } from "./render.js";
+import { updateVisualPlayerProgress } from "./visual-players.js";
 
 const audioPlayerContainer = document.getElementById('audio-player-container');
 const startGameButton = document.getElementById('start-game');
@@ -49,6 +51,9 @@ function loadNewSong() {
     changeAudio();
     renderSongInfo(actualSong);
     updateButtonsListener();
+    enableButtons();
+    renderCassette();
+    updateVisualPlayerProgress("moving-seek-slider");
 }
 
 

@@ -96,6 +96,35 @@ export function createSongInfo(song) {
     year.textContent = song.year;
     yearContainer.appendChild(year);
 
-    console.log(info);
     return info;
+}
+
+
+
+export function createCassette() {
+    const cassetteContainer = document.createElement("div");
+    cassetteContainer.id = "cassette-container";
+
+    const cassetteTapeLeft = document.createElement("div");
+    cassetteTapeLeft.classList.add("cassette-tape", "left");
+    const cassetteTapeRight = document.createElement("div");
+    cassetteTapeRight.classList.add("cassette-tape", "right");
+    cassetteContainer.append(cassetteTapeLeft, cassetteTapeRight);
+
+    const cassetteBody = document.createElement("img");
+    cassetteBody.id = "cassette-body";
+    cassetteBody.src = "/static/assets/visual-players/cassette-body.svg";
+    cassetteBody.alt = "Cassette";
+    cassetteBody.style.setProperty("filter", "hue-rotate(" + Math.floor(Math.random() * 360) + "deg)");
+    cassetteContainer.append(cassetteBody);
+
+    const cassetteReelLeft = document.createElement("img");
+    cassetteReelLeft.classList.add("cassette-reel", "left");
+    cassetteReelLeft.src = "/static/assets/visual-players/cassette-reel.svg";
+    const cassetteReelRight = document.createElement("img");
+    cassetteReelRight.classList.add("cassette-reel", "right");
+    cassetteReelRight.src = "/static/assets/visual-players/cassette-reel.svg";
+    cassetteContainer.append(cassetteReelLeft, cassetteReelRight);
+
+    return cassetteContainer;
 }

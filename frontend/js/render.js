@@ -1,4 +1,8 @@
 import { createSongInfo } from "./components.js";
+import { createCassette } from "./components.js";
+
+const visualPlayer = document.getElementById('visual-player');
+export let cassetteContainer = document.getElementById('cassette-container');
 
 export function renderSongInfo(song) {
     const info = createSongInfo(song);
@@ -12,4 +16,19 @@ export function renderSongInfo(song) {
 
     // Render new song info
     container.appendChild(info);
+}
+
+function cleanVisualPlayers() {
+    Array.from(visualPlayer.children).forEach(kid => {
+        while (visualPlayer.firstChild) {
+            visualPlayer.removeChild(visualPlayer.lastChild);
+        }
+    });
+}
+
+export function renderCassette() {
+    cleanVisualPlayers();
+    const cassette = createCassette();
+    visualPlayer.append(cassette);
+    cassetteContainer = document.getElementById('cassette-container');
 }
