@@ -6,5 +6,9 @@ app = FastAPI()
 app.mount("/static", StaticFiles(directory="frontend"), name="frontend")
 
 @app.get("/")
-def inicio():
+def homepage():
     return FileResponse("frontend/index.html")
+
+@app.get("/games")
+def games():
+    return FileResponse("frontend/games/classic.html")
