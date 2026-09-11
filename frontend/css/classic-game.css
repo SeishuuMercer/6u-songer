@@ -1,0 +1,47 @@
+/* VISUAL PLAYER (CASSETTE) */
+#visual-player {
+    position: relative;
+    width: 500px;
+    height: 300px;
+}
+
+#cassette-container {
+    position: relative;
+    max-height: 100%;
+    max-width: 100%;
+    aspect-ratio: 10/6.5;
+}
+#cassette-container > * {
+    position: absolute;
+    max-height: 100%;
+    max-width: 100%;
+}
+
+.cassette-reel {
+    width: 12%;
+    top: 33%;
+}
+.cassette-reel.left {
+    left: 22.5%;
+    rotate: var(--reel-rotation);
+}
+.cassette-reel.right {
+    left: 65.5%;
+    rotate: var(--reel-rotation);
+}
+
+.cassette-tape {
+    background-color: rgb(60, 40, 20);
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+    top: 42.2%;
+    transform: translate(-50%, -50%);
+}
+.cassette-tape.left {
+    width: var(--tape-left-progress); /* Between 18% and 42% */
+    left: 28.5%;
+}
+.cassette-tape.right {
+    width: var(--tape-right-progress);
+    left: 71.5%;
+}

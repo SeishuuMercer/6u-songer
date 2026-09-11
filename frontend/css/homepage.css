@@ -1,0 +1,108 @@
+:root {
+    --radial-grad-start: farthest-corner at 30% 30%;
+    --category-hsl-1: 70%, 75%;
+    --category-hsl-2: 70%, 87%;
+}
+
+
+
+/* CONTAINERS */
+.container {
+    width: 80%;
+    margin: 0 auto;
+    font-size: 1.2em;
+}
+
+.classic-container {
+    width: 46%;
+    border: 1px solid grey;
+    border-radius: 1em;
+    padding: 1em;
+    margin: 40px 1%;
+}
+
+.game-title {
+    border-bottom: 1px solid black;
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+    text-align: center;
+    font-weight: bold;
+}
+.game-title h2 {
+    font-weight: 900;
+}
+.game-title span {
+    color: rgb(180, 0, 0);
+}
+
+.game-title ~ div {
+    border-bottom: 1px solid black;
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+}
+
+
+/* CATEGORIES */
+.checkbox-container {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 5px;
+}
+
+.category {
+    border: 2px solid #aaa;
+    border-radius: 1em;
+    margin: 2px;
+    padding: 5px;
+    max-width: 200px;
+    text-align: center;
+    opacity: 50%;
+    user-select: none;
+    cursor: pointer;
+}
+.category:hover {
+    filter: brightness(102%);
+}
+.category:has(:checked) {
+    opacity: 100%;
+}
+
+.category input {
+    display: none;
+}
+
+.category:nth-of-type(5n + 1) {
+    background: radial-gradient(
+        var(--radial-grad-start),
+        hsl(0, var(--category-hsl-2)),
+        hsl(0, var(--category-hsl-1))
+    );
+}
+.category:nth-of-type(5n + 2) {
+    background: radial-gradient(
+        var(--radial-grad-start),
+        hsl(100, var(--category-hsl-2)),
+        hsl(100, var(--category-hsl-1))
+    );
+}
+.category:nth-of-type(5n + 3) {
+    background: radial-gradient(
+        var(--radial-grad-start),
+        hsl(50, var(--category-hsl-2)),
+        hsl(50, var(--category-hsl-1))
+    );
+}
+.category:nth-of-type(5n + 4) {
+    background: radial-gradient(
+        var(--radial-grad-start),
+        hsl(195, var(--category-hsl-2)),
+        hsl(195, var(--category-hsl-1))
+    );
+}
+.category:nth-of-type(5n + 5) {
+    background: radial-gradient(
+        var(--radial-grad-start),
+        hsl(270, var(--category-hsl-2)),
+        hsl(270, var(--category-hsl-1))
+    );
+}

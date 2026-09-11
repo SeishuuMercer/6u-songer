@@ -1,0 +1,18 @@
+# Entorno virtual
+.venv/
+
+# Caché Python
+__pycache__/
+*.pyc
+
+# VSCode
+.vscode/
+
+# songs
+frontend/assets/songs/*.mp3
+
+# Variables privadas
+.env
+
+# macOS
+.DS_Store

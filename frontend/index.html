@@ -5,15 +5,65 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>6U Songer</title>
 
-    <link rel="stylesheet" href="/static/css/styles.css">
+    <link rel="stylesheet" href="/static/css/global.css">
+    <link rel="stylesheet" href="/static/css/homepage.css">
     <link rel="icon" href="/static/assets/favicon.ico">
 </head>
 
 <body>
     <div class="container">
 
-        <p>Homepage</p>
+        <div class="classic-container">
+            <div class="game-title">
+                <h2>Clásico</h2>
+                <p>Adivina canciones escuchando solo los primeros <span>30 segundos</span>.</p>
+            </div>
+
+            <div class="category-container los-40-principales">
+                <h4>Por década</h4>
+                <p>Los singles más populares de cada década.</p>
+                
+                <div class="checkbox-container">
+                    <label class="category" for="1960">1960
+                        <input type="checkbox" name="1960" id="1960" checked>
+                    </label>
+                    <label class="category" for="1970">1970
+                        <input type="checkbox" name="1970" id="1970" checked>
+                    </label>
+                    <label class="category" for="1980">1980
+                        <input type="checkbox" name="1980" id="1980" checked>
+                    </label>
+                    <label class="category" for="1990">1990
+                        <input type="checkbox" name="1990" id="1990" checked>
+                    </label>
+                    <label class="category" for="2000">2000
+                        <input type="checkbox" name="2000" id="2000" checked>
+                    </label>
+                    <label class="category" for="2010">2010
+                        <input type="checkbox" name="2010" id="2010">
+                    </label>
+                    <label class="category" for="2020">2020
+                        <input type="checkbox" name="2020" id="2020">
+                    </label>
+                </div>
+            </div>
+            <div class="category-container videogames">
+                <h4>Videojuegos</h4>
+                <p>Bandas sonoras de videojuegos.</p>
+
+                <div class="checkbox-container">
+                    <label class="category" for="goty">Nominados a GOTY
+                        <input type="checkbox" name="goty" id="goty" checked>
+                    </label>
+                </div>
+            </div>
+
+            <button class="start-game" id="start-game-classic">Comenzar</button>
+        </div>
+
 
     </div>
+
+    <script src="/static/js/main.js" type="module"></script>
 </body>
 </html>
