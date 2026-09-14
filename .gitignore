@@ -9,7 +9,8 @@ __pycache__/
 .vscode/
 
 # songs
-frontend/assets/songs/*.mp3
+frontend/assets/songs/offline/
+frontend/assets/songs/offline.json
 
 # Variables privadas
 .env
