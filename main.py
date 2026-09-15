@@ -9,6 +9,6 @@ app.mount("/static", StaticFiles(directory="frontend"), name="frontend")
 def homepage():
     return FileResponse("frontend/index.html")
 
-@app.get("/games")
+@app.get("/games/classic")
 def games():
     return FileResponse("frontend/games/classic.html")
