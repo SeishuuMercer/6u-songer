@@ -13,14 +13,14 @@
     font-size: 1.2em;
 }
 
-.classic-container {
+#classic-container {
     width: 46%;
     border: 3px solid grey;
     border-radius: 20px;
     margin: 40px auto;
 }
 
-.classic-container > div {
+#classic-container > div {
     padding: 1em;
 }
 

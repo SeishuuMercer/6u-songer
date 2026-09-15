@@ -8,12 +8,15 @@ __pycache__/
 # VSCode
 .vscode/
 
-# songs
-frontend/assets/songs/offline/
-frontend/assets/songs/offline.json
-
 # Variables privadas
 .env
 
 # macOS
 .DS_Store
+
+# songs
+frontend/assets/songs/offline/
+frontend/assets/songs/offline.json
+
+# admin-tests
+frontend/admin-tests/
