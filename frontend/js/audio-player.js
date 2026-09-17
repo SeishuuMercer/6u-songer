@@ -10,6 +10,7 @@ const backButton = document.getElementById('back10s-button');
 const forwButton = document.getElementById('forw10s-button');
 const stopButton = document.getElementById('stop-button');
 const extraTimeButton = document.getElementById('extraTime');
+const infoButtons = document.getElementsByClassName('info-button');
 const playIcon = playButton.querySelector('#play-icon');
 const pauseIcon = playButton.querySelector('#pause-icon');
 const volumeIcon = muteButton.querySelector('#volume-icon');
@@ -18,6 +19,7 @@ let playState = 'pause';
 let muteState = 'unmute';
 export let isFullDuration = false;
 let totalDuration = 30.05;
+let disableableButtons = [];
 
 // I was using this a lot of times, so I got it out of the event listener and created a variable
 const pauseAudio = () => {
@@ -28,6 +30,9 @@ const pauseAudio = () => {
     cancelAnimationFrame(rAF);
 }
 
+
+
+// BUTTONS (play, stop...)
 // toggles between play and pause when icon is clicked
 playButton.addEventListener('click', () => {
     if (playState === 'pause') {
@@ -57,7 +62,75 @@ muteButton.addEventListener('click', () => {
     }
 });
 
+// go back or forward 10 seconds ← →
+backButton.addEventListener('click', () => {
+    audio.currentTime -= 10;
+    updateSliderToCurrentTime();
+    updateVisualPlayerProgress();
+});
+forwButton.addEventListener('click', () => {
+    audio.currentTime += 10;
+    updateSliderToCurrentTime();
+    updateVisualPlayerProgress();
+});
 
+// stop ⏹
+export function stopSong() {
+    pauseAudio();
+    audio.currentTime = 0;
+    updateSliderToCurrentTime();
+    updateVisualPlayerProgress();
+}
+stopButton.addEventListener('click', () => {
+    stopSong();
+});
+
+// extra time button
+extraTimeButton.addEventListener('click', () => {
+    isFullDuration = true;
+    totalDuration = audio.duration;
+    extraTimeButton.setAttribute("disabled", ""); // Reactivar: extraTimeButton.removeAttribute("disabled");
+    displayDuration();
+    setSliderMax();
+    updateVisualPlayerProgress();
+});
+
+/* HANDLE INFO BUTTONS */
+// disable/enable buttons and inputs when loading a new song
+Array.from(audioPlayerContainer.children).forEach(element => {
+    if (['BUTTON', 'INPUT'].includes(element.tagName)) {
+        disableableButtons.push(element);
+    }
+});
+
+export function disableButtons() {
+    disableableButtons.forEach(button => {
+        button.setAttribute("disabled", "");
+    });
+}
+export function enableButtons() {
+    disableableButtons.forEach(button => {
+        button.removeAttribute("disabled");
+    });
+}
+
+// update buttons when new song is loaded
+export function updateButtonsListener() {
+    Array.from(infoButtons).forEach(button => {
+        button.addEventListener('click', () => {
+            button.classList.add("hidden");
+
+            // Botón global (Mostrar todo)
+            if (button.id === "info-thumb-button") {
+                Array.from(infoButtons).forEach(button => {button.classList.add("hidden");});
+            }
+        });
+    });
+}
+updateButtonsListener(); // inmediately use, for testing
+
+
+// detect change in sliders (both duration and volume)
 const showRangeProgress = (rangeInput) => {
     if (rangeInput === seekSlider) {
         audioPlayerContainer.style.setProperty('--seek-before-width', rangeInput.value / rangeInput.max * 100 + '%');
@@ -74,14 +147,6 @@ volumeSlider.addEventListener('input', (e) => {
     showRangeProgress(e.target);
 });
 
-extraTimeButton.addEventListener('click', () => {
-    isFullDuration = true;
-    totalDuration = audio.duration;
-    extraTimeButton.setAttribute("disabled", ""); // Reactivar: extraTimeButton.removeAttribute("disabled");
-    displayDuration();
-    setSliderMax();
-    updateVisualPlayerProgress();
-})
 
 
 /* FUNCTIONALITY OF THE AUDIO PLAYER (MOST OF IT) */
@@ -123,33 +188,7 @@ const whilePlaying = () => {
     rAF = requestAnimationFrame(whilePlaying);
 }
 
-
-/* WHEN A NEW SONG IS LOADED */
-const newSongButton = document.getElementById('new-song');
-newSongButton.addEventListener('click', () => {
-    isFullDuration = false;
-    newSongLoaded();
-});
-
-function newSongLoaded() {
-    if (isFullDuration) {
-        totalDuration = audio.duration
-    } else {totalDuration = audio.duration / 2}
-    displayDuration();
-    setSliderMax();
-    updateVisualPlayerProgress();
-}
-
-if (audio.readyState > 0) {
-    newSongLoaded();
-} else {
-    audio.addEventListener('loadedmetadata', () => {
-        newSongLoaded();
-    });
-}
-
-
-
+// sliders event listeners
 seekSlider.addEventListener('input', () => {
     currentTimeContainer.textContent = calculateTime(seekSlider.value);
     if (!audio.paused) {
@@ -173,25 +212,23 @@ volumeSlider.addEventListener('input', (e) => {
 
 
 
-// go back or forward 10 seconds ← →
-backButton.addEventListener('click', () => {
-    audio.currentTime -= 10;
-    updateSliderToCurrentTime();
-    updateVisualPlayerProgress();
-});
-forwButton.addEventListener('click', () => {
-    audio.currentTime += 10;
-    updateSliderToCurrentTime();
-    updateVisualPlayerProgress();
-});
+/* WHEN A NEW SONG IS LOADED */
+export function setIsFullDuration(bool) {isFullDuration = bool} // true or false
 
-// stop ⏹
-export function stopSong() {
-    pauseAudio();
-    audio.currentTime = 0;
-    updateSliderToCurrentTime();
+function newSongLoaded() {
+    if (isFullDuration) {
+        // totalDuration = audio.duration
+        console.log("ASDFGHJKL");
+    } else {totalDuration = audio.duration / 2}
+    displayDuration();
+    setSliderMax();
     updateVisualPlayerProgress();
 }
-stopButton.addEventListener('click', () => {
-    stopSong();
-});
+
+if (audio.readyState > 0) {
+    newSongLoaded();
+} else {
+    audio.addEventListener('loadedmetadata', () => {
+        newSongLoaded();
+    });
+}

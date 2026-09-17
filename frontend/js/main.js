@@ -1,11 +1,15 @@
-const startGameButton = document.getElementById("start-game-classic");
-const allCheckboxes = document.getElementsByClassName("category-checkbox");
+import { gameStart } from "./api.js";
+
+const ClassicStartGameButton = document.getElementById("start-game-classic");
+const ClassicCheckboxes = document.getElementsByClassName("classic-category-checkbox");
 let categoriesSelected = []
 
-startGameButton.addEventListener("click", () => {
+ClassicStartGameButton.addEventListener("click", () => {
     categoriesSelected = [];
-    Array.from(allCheckboxes).forEach(checkbox => {
+    Array.from(ClassicCheckboxes).forEach(checkbox => {
         if (checkbox.checked) {categoriesSelected.push(checkbox.id);}
     });
     console.log(categoriesSelected);
+
+    gameStart("classic", categoriesSelected);
 });

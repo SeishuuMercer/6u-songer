@@ -15,8 +15,7 @@ __pycache__/
 .DS_Store
 
 # songs
-frontend/assets/songs/offline/
-frontend/assets/songs/offline.json
+frontend/assets/classic-songs/
 
 # admin-tests
 frontend/admin-tests/

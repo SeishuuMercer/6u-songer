@@ -1,45 +1,33 @@
-import { stopSong } from "./audio-player.js";
-import { renderSongInfo } from "./render.js";
-import { renderCassette } from "./render.js";
+import { stopSong, setIsFullDuration, disableButtons, enableButtons, updateButtonsListener } from "./audio-player.js";
+import { renderSongInfo, renderCassette } from "./render.js";
 import { updateVisualPlayerProgress } from "./visual-players.js";
 
 const audioPlayerContainer = document.getElementById('audio-player-container');
 const startGameButton = document.getElementById('start-game');
 const newSongButton = document.getElementById('new-song');
 const audioElement = document.getElementById('audio-element');
-const infoButtons = document.getElementsByClassName('info-button');
 let songsJson = [];
-let disableableButtons = [];
-let actualSong = {};
+let actualSong = {}
 
-Array.from(audioPlayerContainer.children).forEach(element => {
-    if (['BUTTON', 'INPUT'].includes(element.tagName)) {
-        disableableButtons.push(element);
-    }
-});
+const songsData = JSON.parse(sessionStorage.getItem("songsData")); // resulting songs from the category selection
+console.log("RESULTING SONGS:"); console.log(songsData);
 
 function getRandomInt(max) {return Math.floor(Math.random()*max)};
-
-// Disable/Enable song buttons and inputs
-function disableButtons() {
-    disableableButtons.forEach(button => {
-        button.setAttribute("disabled", "");
-    });
-}
-function enableButtons() {
-    disableableButtons.forEach(button => {
-        button.removeAttribute("disabled");
-    });
-}
 
 // Change song audio
 function changeAudio() {
     stopSong();
-    audioElement.src = `/static/assets/songs/offline/${actualSong.id}.mp3`;
+    audioElement.src = `/static/assets/classic-songs/offline/${actualSong.id}.mp3`;
 }
 
 
 /* LOAD NEW SONG */
+newSongButton.addEventListener('click', () => {
+    setIsFullDuration(false);
+    loadNewSong();
+});
+
+
 function loadNewSong() {
     // Categoría aleatoria
     const category = songsJson[getRandomInt(songsJson.length)];
@@ -60,7 +48,7 @@ function loadNewSong() {
 /* IMPORT JSON FILES */
 startGameButton.addEventListener('click', () => {
     disableButtons();
-    fetch("/static/assets/songs/offline.json")
+    fetch("/static/assets/classic-songs/offline.json")
         .then(response => response.json())
         .then(data => {
             songsJson.push({"offline": data});
@@ -69,24 +57,3 @@ startGameButton.addEventListener('click', () => {
             loadNewSong();
         })
 });
-
-newSongButton.addEventListener('click', () => {
-    loadNewSong();
-});
-
-
-/* HANDLE INFO BUTTONS */
-function updateButtonsListener() {
-    Array.from(infoButtons).forEach(button => {
-        button.addEventListener('click', () => {
-            button.classList.add("hidden");
-
-            // Botón global (Mostrar todo)
-            if (button.id === "info-thumb-button") {
-                Array.from(infoButtons).forEach(button => {button.classList.add("hidden");});
-            }
-        });
-    });
-}
-// for tests:
-updateButtonsListener();
