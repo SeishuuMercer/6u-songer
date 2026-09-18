@@ -1,4 +1,3 @@
-let eventSource = null;
 export async function gameStart(mode, categoriesSelected) {
 
     const params = new URLSearchParams();
@@ -21,4 +20,23 @@ export async function gameStart(mode, categoriesSelected) {
     sessionStorage.setItem("songsData", JSON.stringify(songsData));
 
     window.location.href = "/games/classic";
+}
+
+export async function downloadSong(song) {
+    // DOWNLOAD SONG
+    const params = new URLSearchParams();
+
+
+    // Offline testing
+    const offline_songs = ["frjdcnINxxU", "AEz6K83bq-4", "Qv71wGCKBA0"];
+    if (offline_songs.includes(song.id)) {
+        params.append("url", song.id);
+    }
+
+
+
+    const response = await fetch(`/download?${params}`);
+    const resultSong = await response.json();
+
+    return resultSong;
 }

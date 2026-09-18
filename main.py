@@ -3,6 +3,13 @@ from fastapi.staticfiles import StaticFiles
 from fastapi.responses import FileResponse
 import json
 
+import yt_dlp
+from yt_dlp.utils import download_range_func
+from pathlib import Path
+
+DOWNLOAD_DIR = Path("downloads")
+DOWNLOAD_DIR.mkdir(exist_ok=True)
+
 app = FastAPI()
 app.mount("/static", StaticFiles(directory="frontend"), name="frontend")
 
@@ -28,10 +35,49 @@ async def game_start(
     songs_data = []
 
     if mode == "classic":
-        # Tests offline
-        if "offline" in categories:
-            with open("frontend/assets/classic-songs/offline.json", "r", encoding="utf-8") as file:
-                file_result = json.load(file)[0]
+        for category in categories:
+            with open(f"frontend/assets/classic-songs/{category}.json", "r", encoding="utf-8") as file:
+                file_result = json.load(file)
                 songs_data.append(file_result)
 
     return songs_data
+
+
+
+# # YT-DLP
+# Download song
+@app.get("/download")
+def download_song(url: str):
+    options = {
+        "format": "bestaudio/best",
+        "outtmpl": str(DOWNLOAD_DIR / "%(id)s.%(ext)s"),
+        "noplaylist": True,
+        "download_ranges": download_range_func(None, [(0, 60)])
+    }
+
+    with yt_dlp.YoutubeDL(options) as ydl:
+        info = ydl.extract_info(url, download=True)
+        filename = ydl.prepare_filename(info)
+
+    return {
+        "title": info["title"],
+        "url": f"/audio/{Path(filename).name}"
+    }
+
+# Upload song to an url
+@app.get("/audio/{filename}")
+def get_audio(filename: str):
+    file_path = DOWNLOAD_DIR / filename
+
+    print(f"FILE_PATH:", file_path)
+    return FileResponse(
+        file_path,
+        media_type="audio/mpeg",
+        filename=filename
+    )
+
+
+# TESTS OFFLINE
+@app.get("/frjdcnINxxU")
+def ranas():
+    return FileResponse("frontend/assets/classic-songs/offline/frjdcnINxxU.mp3")
