@@ -12,7 +12,7 @@ let actualCategoryIndex = 0;
 let actualCategoryName = "";
 let actualCategory = {};
 let actualSong = {};
-let usedSongs = [];
+let actualSongIndex = 0;
 
 const songsData = JSON.parse(sessionStorage.getItem("songsData")); // resulting songs from the categories selection
 console.log("GAME SONGS:"); console.log(songsData);
@@ -34,16 +34,16 @@ newSongButton.addEventListener('click', () => {
 
 
 async function loadNewSong() {
-    actualCategoryIndex = getRandomInt(songsData.length); // Int
-    actualCategory = songsData[actualCategoryIndex]; // Object {}
-    actualCategoryName = Object.keys(actualCategory)[0]; // String ""
-    actualSong = actualCategory[actualCategoryName][getRandomInt(actualCategory[actualCategoryName].length)]; // Object {}
-
-    if (usedSongs.includes(actualSong.id)) { // avoid repeating songs
-        console.log("REPETIDO");
-        // loadNewSong()
+    
+    console.log(songsData.length);
+    if (!songsData.length > 0) { // Avoid repeating songs
+        console.log("¡NO QUEDAN MÁS CANCIONES!");
     } else {
-        usedSongs.push(actualCategoryName[actualSong.id]);
+        actualCategoryIndex = getRandomInt(songsData.length); // Int
+        actualCategory = songsData[actualCategoryIndex]; // Object {}
+        actualCategoryName = Object.keys(actualCategory)[0]; // String ""
+        actualSong = actualCategory[actualCategoryName][getRandomInt(actualCategory[actualCategoryName].length)]; // Object {}
+
         const downloadedSong = await downloadSong(actualSong);
         
         changeAudio();
@@ -52,6 +52,18 @@ async function loadNewSong() {
         enableButtons();
         renderCassette();
         updateVisualPlayerProgress("moving-seek-slider");
+
+        // Remove song from category:
+        actualSongIndex = songsData[actualCategoryIndex][actualCategoryName].indexOf(actualSong);
+        songsData[actualCategoryIndex][actualCategoryName].splice(actualSongIndex, 1);
+
+        // Remove category if empty:
+        if (songsData[actualCategoryIndex][actualCategoryName].length <= 0) {
+            songsData.splice(actualCategoryIndex, 1);
+        }
+
+        
+        console.log("ACTUAL SONG:"); console.log(actualSong);
+        console.log("songsData:"); console.log(songsData);
     }
-    console.log("usedSongs:"); console.log(usedSongs);
 }
