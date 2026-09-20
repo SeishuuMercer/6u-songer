@@ -10,6 +10,10 @@ from pathlib import Path
 DOWNLOAD_DIR = Path("downloads")
 DOWNLOAD_DIR.mkdir(exist_ok=True)
 
+# info for admin; not used in real website
+list_of_files = [f.stem for f in DOWNLOAD_DIR.iterdir()]
+print(f"|6-U| THERE'S [{len(list_of_files)}] SONGS ALREADY DOWNLOADED.")
+
 app = FastAPI()
 app.mount("/static", StaticFiles(directory="frontend"), name="frontend")
 
@@ -38,7 +42,9 @@ async def game_start(
         for category in categories:
             with open(f"frontend/assets/classic-songs/{category}.json", "r", encoding="utf-8") as file:
                 file_result = json.load(file)
-                songs_data.append(file_result)
+                songs_data.append(
+                    {category: file_result}
+                )
 
     return songs_data
 
@@ -48,6 +54,18 @@ async def game_start(
 # Download song
 @app.get("/download")
 def download_song(url: str):
+    # Check if the song is already downloaded in "downloads" folder
+    # (Offline songs should always be in "downloads" folder)
+    list_of_files = [f.stem for f in DOWNLOAD_DIR.iterdir()]
+    if url in list_of_files:
+        print(f"|6-U| Song already downloaded [{url}.webm].")
+        return {
+            "url": f"/audio/{url}.webm"
+        }
+
+
+
+    # Download song
     options = {
         "format": "bestaudio/best",
         "outtmpl": str(DOWNLOAD_DIR / "%(id)s.%(ext)s"),
@@ -69,15 +87,8 @@ def download_song(url: str):
 def get_audio(filename: str):
     file_path = DOWNLOAD_DIR / filename
 
-    print(f"FILE_PATH:", file_path)
     return FileResponse(
         file_path,
         media_type="audio/mpeg",
         filename=filename
     )
-
-
-# TESTS OFFLINE
-@app.get("/frjdcnINxxU")
-def ranas():
-    return FileResponse("frontend/assets/classic-songs/offline/frjdcnINxxU.mp3")

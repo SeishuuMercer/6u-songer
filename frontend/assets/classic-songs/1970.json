@@ -1,0 +1,618 @@
+[
+    {
+        "id": "MYU3F8uUGiw",
+        "title": "Candle in the Wind",
+        "artist": "Elton John",
+        "album": "Goodbye Yellow Brick Road",
+        "year": "1973",
+        "thumbnail": "https://yt3.googleusercontent.com/unJnxDEPuJzB3e9NF9H49ZkIBsccjJabj0MnHjGNt6Rdtgz8DTGFMFTOACDwB4Fy6xzNkrEEm31hDg3m=w544-h544-l90-rj"
+    },
+    {
+        "id": "Co-Q6od-BO0",
+        "title": "Gwendolyne",
+        "artist": "Julio Iglesias",
+        "album": "Gwendolyne",
+        "year": "1970",
+        "thumbnail": "https://yt3.googleusercontent.com/rzmVvEttrFCw4uFDiZnOK55xj3FLak7-QOMKpHUD2EMYPem3_-Nn7LGUPvr3zRnk2tM_UdLMjCWROpYS=w544-h544-s-l90-rj"
+    },
+    {
+        "id": "1PKzDvqxAiE",
+        "title": "El Cóndor Pasa (If I Could)",
+        "artist": "Simon & Garfunkel",
+        "album": "Bridge Over Troubled Water",
+        "year": "1970",
+        "thumbnail": "https://yt3.googleusercontent.com/aRoEPZaBuEWiV94BDqWdajwGZYhh65T2W0ltw5xZtuTwbx2VnyW7lvRKMd6T-CouqDBho909R7QZwNxO=w544-h544-l90-rj"
+    },
+    {
+        "id": "YsA1bD6XSwM",
+        "title": "Candida",
+        "artist": "Tony Orlando & Dawn",
+        "album": "Candida",
+        "year": "1970",
+        "thumbnail": "https://yt3.googleusercontent.com/-NE5UCn0WNUOzYfr8kTD64P9pP1iiM7MK-c02m0CWbtLpRlboa6k3n23LLy7tmORuhkrWZ5D-3InSQw8=w544-h544-s-l90-rj"
+    },
+    {
+        "id": "A5Ya7_wVb2w",
+        "title": "Love Story",
+        "artist": "Francis Lai",
+        "album": "Love Story",
+        "year": "1970",
+        "thumbnail": "https://yt3.googleusercontent.com/vinprcIWRzIZ9aF7kPZGCOrKUctbbISxncO0BawHQPjQFfGhCKDXv4nD_24uYczNsGRnB1lrsNxIj1On=w544-h544-s-l90-rj"
+    },
+    {
+        "id": "v_WDtY7VzHI",
+        "title": "Baby Jump",
+        "artist": "Mungo Jerry",
+        "album": "Electronically Tested",
+        "year": "1971",
+        "thumbnail": "https://yt3.googleusercontent.com/NgsilmGlTSkUqqzmQig2PUNZcNfwea-jvyvZyWSyd1FuYSQeuyFx7u2hbkAbZIj3g-aWAdg_fW4BQ9vSNA=w544-h544-l90-rj"
+    },
+    {
+        "id": "cBB_LFCguoI",
+        "title": "En mis sueños",
+        "artist": "Blume",
+        "album": "Zapatos Azules de Gamuza (Blue Suedes Shoes)",
+        "year": "1971",
+        "thumbnail": "https://yt3.googleusercontent.com/t6bBy0mpqII8KMxCQAM4AMbcNu7CxEMxOil7G1UH9b4BCXbi4g5CFpnyYXohOTxKKB_FnptiRifyeRjtBQ=w544-h544-l90-rj"
+    },
+    {
+        "id": "Bar7SzNLnY0",
+        "title": "Brown Sugar",
+        "artist": "The Rolling Stones",
+        "album": "Sticky Fingers",
+        "year": "1971",
+        "thumbnail": "https://yt3.googleusercontent.com/ILDXr8-iir-ePpkWFGfZmmxYSSnzpqqR__RgVt_ResE284TQiH1xgeEEI9DksWhbZr8OfurU2C8QeMU=w544-h544-l90-rj"
+    },
+    {
+        "id": "Zcp8WTOAYpM",
+        "title": "Historia de amor (Love Story)",
+        "artist": "Astrud Gilberto",
+        "album": "Astrud Gilberto W/ Stanley Turrentine",
+        "year": "1971",
+        "thumbnail": "https://yt3.googleusercontent.com/PlgFXbQfOzPdmeRtDWz1Fyjtr-72q9SvwL9aFJEKHGJbNhTzlN3_Cjp4fhw5nOxJ_4M8VZ0rGlIHd16L=w544-h544-l90-rj"
+    },
+    {
+        "id": "guvc5mtKBxQ",
+        "title": "Mammy Blue",
+        "artist": "Joël Daydé",
+        "album": "J'Aime - Mamy Blue",
+        "year": "1970",
+        "thumbnail": "https://yt3.googleusercontent.com/3AIDxCRpn2eNSHo0jFNplY55os1inluEg2kEpL3cEG8rNhvwPX8ggPUEuCW7jrF9XKZ28ZqrELxQGRRq=w544-h544-l90-rj"
+    },
+    {
+        "id": "cp1m4B3HRhg",
+        "title": "Get It On",
+        "artist": "T. Rex",
+        "album": "Electric Warrior",
+        "year": "1971",
+        "thumbnail": "https://yt3.googleusercontent.com/mT55EXnIgQKhH-wONAeVjc--LNwdINylUGc334FGu4NwekR1KcsbFSRoQUandyPL3Pb9UR6F7l8-I409=w544-h544-s-l90-rj"
+    },
+    {
+        "id": "EOl7dh7a-6g",
+        "title": "Maggie May",
+        "artist": "Rod Stewart",
+        "album": "Every Picture Tells A Story",
+        "year": "1971",
+        "thumbnail": "https://yt3.googleusercontent.com/TbN_4B-gqEhYNt1QYgOYGRsTFjLHazY88pjnREs3S7hu3z_5_EBCUtJtPZxpPcLj54OZoeqTeTKlGA3t=w544-h544-l90-rj"
+    },
+    {
+        "id": "_Svb95SAOM8",
+        "title": "The Witch Queen Of New Orleans",
+        "artist": "Redbone",
+        "album": "The Witch Queen of New Orleans (aka Message from a Drum) [Expanded Edition]",
+        "year": "1971",
+        "thumbnail": "https://yt3.googleusercontent.com/qlmLQzWjDgw-OYORKbbMlpL3mx2ASUQYaxIEqj-oUZV8GZDgx5uKryk-A9dosrxg7VShvXrliRICjBnT=w544-h544-l90-rj"
+    },
+    {
+        "id": "zO5NCtViMa4",
+        "title": "Soley, soley",
+        "artist": "Middle of the Road",
+        "album": "Acceleration (Expanded Edition)",
+        "year": "1972",
+        "thumbnail": "https://yt3.googleusercontent.com/lTfhN7LtTfkMA5ZqykA1rQL4HAZBwf3jM54M4mFoMvScexw5cygXXZTIUcK9RtgIFOF4t61f07d8rGOq=w544-h544-l90-rj"
+    },
+    {
+        "id": "vppXh8enqpM",
+        "title": "Yo no soy esa",
+        "artist": "Mari Trini",
+        "album": "Escúchame",
+        "year": "1971",
+        "thumbnail": "https://yt3.googleusercontent.com/h7T-2TXcbD7UhSS9a233LINRO8eE4tDWEPWHT4p3xASNr9TM_y-c4n3sHk_8KqeslLko6-QZFuEAP3jf=w544-h544-s-l90-rj"
+    },
+    {
+        "id": "2gsmZ-UZAA4",
+        "title": "Un beso y una flor",
+        "artist": "Nino Bravo",
+        "album": "Un Beso Y Una Flor",
+        "year": "1972",
+        "thumbnail": "https://yt3.googleusercontent.com/aPsh3BJHBAmbBhSXkBXMeB8ABm1_fcC3DwEBgCTXMBw8JHgapxKCapS8WMaUNUaletPQEiWjVQ3UPCvS=w544-h544-l90-rj"
+    },
+    {
+        "id": "VGEw0HCw0qk",
+        "title": "Amor, amar",
+        "artist": "Camilo Sesto",
+        "album": "Solo un Hombre",
+        "year": "1972",
+        "thumbnail": "https://yt3.googleusercontent.com/a_0oz8KCQmGa33tHW7fqM6uorrEh20XI0sBMqjpCShXUlLv85ksWhSYo_Hlf4YLsIDOULy95KRZ43EXd=w544-h544-l90-rj"
+    },
+    {
+        "id": "WmK_TQ4wSrM",
+        "title": "Get Down",
+        "artist": "Gilbert O'Sullivan",
+        "album": "I'm a Writer, Not a Fighter",
+        "year": "1973",
+        "thumbnail": "https://yt3.googleusercontent.com/wBjPe2SL2tS3swjyCP_dAtdPmq7ml7F5WjqfV7lAk71pkOU992I-Q-8zL3yLzEpzBf-Kk48aCEFc9R9lgw=w544-h544-l90-rj"
+    },
+    {
+        "id": "Y4WtFMNvOgE",
+        "title": "Todo por nada",
+        "artist": "Camilo Sesto",
+        "album": "Camilo Sesto - Algo Mas",
+        "year": "1973",
+        "thumbnail": "https://yt3.googleusercontent.com/3JfMtFSLvJMBwa1lVZ1r_aB0jfWhq0wJoI1Xf4A8aEx8voeyYYwLeaCr0uAhlSePCuXCDlrCpvLSmg_o=w544-h544-l90-rj"
+    },
+    {
+        "id": "HAKS5JIurm8",
+        "title": "48 Crash",
+        "artist": "Suzi Quatro",
+        "album": "Suzi Quatro",
+        "year": "1973",
+        "thumbnail": "https://yt3.googleusercontent.com/_dmrYK2osbNhaSGWBpa2nQkIZRA7Fnbo8PEZQwBMnPhaUkSiJptYr_V9zQA9tC03H4vrEhK28YhitSkG-w=w544-h544-l90-rj"
+    },
+    {
+        "id": "nevdSt_2PIM",
+        "title": "Photograph",
+        "artist": "Ringo Starr",
+        "album": "Ringo",
+        "year": "1973",
+        "thumbnail": "https://yt3.googleusercontent.com/iVrGvCoX7gFGGc3wcHvVQSbu21GIrjWGhUfnHsI0FC62LSY1N-ox5EDx2IlRZxjACm4kUJgLSZxqvQM=w544-h544-l90-rj"
+    },
+    {
+        "id": "oB9-t0zH0LM",
+        "title": "Devil Gate Drive",
+        "artist": "Suzi Quatro",
+        "album": "Quatro",
+        "year": "1974",
+        "thumbnail": "https://yt3.googleusercontent.com/hyqQimdvv_wEEiWOYola8se6C1zakPYuRJZS05Y2P0ZVQSquUBAenz6uVOz0q-m4Z4dURvff1eKP8M_W=w544-h544-l90-rj"
+    },
+    {
+        "id": "9y-8ZiAJiQo",
+        "title": "Waterloo",
+        "artist": "ABBA",
+        "album": "Waterloo (Deluxe Edition)",
+        "year": "1974",
+        "thumbnail": "https://yt3.googleusercontent.com/kxm3s2uaDJ7FtFA_BT492QOgRDwYk_vDZ7GGPMkSzTPlWMNs7IWzZ1n67vwrlWN5diCkx0oQD2LbH6W0=w544-h544-l90-rj"
+    },
+    {
+        "id": "OIIvnviDIfQ",
+        "title": "Ayudadme",
+        "artist": "Camilo Sesto",
+        "album": "Camilo",
+        "year": "1974",
+        "thumbnail": "https://yt3.googleusercontent.com/s0aa92iyOcLLXDpQJSMKHxzhqkBiONLuyn5jLMs75ofJxDHf_cPHeTmjPQQjwrECqU-rCEpfuhzKh0sN=w544-h544-l90-rj"
+    },
+    {
+        "id": "oygRCAJkAqQ",
+        "title": "I Can Help",
+        "artist": "Billy Swan",
+        "album": "I Can Help",
+        "year": "1974",
+        "thumbnail": "https://yt3.googleusercontent.com/Jk3Qbj58cene7jfNwBABjSvffcsuJQMwWtdI4CYqnmh9_s-undm1wOoWAY48XQsqNgznm68X3JTnZ8bL=w544-h544-l90-rj"
+    },
+    {
+        "id": "kiLhFwlUVYs",
+        "title": "Melina",
+        "artist": "Camilo Sesto",
+        "album": "Amor Libre",
+        "year": "1975",
+        "thumbnail": "https://yt3.googleusercontent.com/xWM91Vb_T1P7QF3Lz5CjHN7dQ5LFOdMcCrGyaB5qvPFOv2qCJ1vkeW3WRgVEJXAX8s2eX9o5vlfkhwRZ=w544-h544-l90-rj"
+    },
+    {
+        "id": "txpzAuXdpi0",
+        "title": "Una paloma blanca",
+        "artist": "George Baker Selection",
+        "album": "Paloma Blanca",
+        "year": "1975",
+        "thumbnail": "https://yt3.googleusercontent.com/3LKYbhz0iRQDhbJyYzARdIVoznzQsW6zSY_qcJs8iFYFfhIanvohSbEAslwrsZDfCBD0zXnXDsyfKdVO=w544-h544-l90-rj"
+    },
+    {
+        "id": "4Dp48Acl62E",
+        "title": "The Hustle",
+        "artist": "Van McCoy & The Soul City Symphony",
+        "album": "Disco Baby",
+        "year": "1975",
+        "thumbnail": "https://yt3.googleusercontent.com/fUhrI9AO7l7qmbjoiGALtv7tbM4PBcw9PvPT_7QQlI_fvcopFUwGcHpnqrdyS5Ru_3WVmDkBXbM99294=w544-h544-l90-rj"
+    },
+    {
+        "id": "rzT98Z0iaXo",
+        "title": "Que no soy yo",
+        "artist": "Joan Baptista Humet",
+        "album": "Dialogos",
+        "year": "1975",
+        "thumbnail": "https://yt3.googleusercontent.com/8IkIPWpgHR5cdIPXcyzlaft2733-FhjxIaBNHAJx_Ont0Th6qrScYKQ4x3NPIVLsezh63yy6TTaD8czYBQ=w544-h544-l90-rj"
+    },
+    {
+        "id": "b3WPRga3tYs",
+        "title": "Jamás",
+        "artist": "Camilo Sesto",
+        "album": "Amor Libre",
+        "year": "1975",
+        "thumbnail": "https://yt3.googleusercontent.com/xWM91Vb_T1P7QF3Lz5CjHN7dQ5LFOdMcCrGyaB5qvPFOv2qCJ1vkeW3WRgVEJXAX8s2eX9o5vlfkhwRZ=w544-h544-l90-rj"
+    },
+    {
+        "id": "NGZdeEdpf80",
+        "title": "Quisiera decir tu nombre",
+        "artist": "José Luis Perales",
+        "album": "Por si quieres conocerme",
+        "year": "1976",
+        "thumbnail": "https://yt3.googleusercontent.com/ixv3qaiqJ338qhidTzUtc7PiAd8I9LuSsYMHq9Z_urJrboUgU3S3AGcldevZCienb4T1X5ZMzx5iZmtH=w544-h544-l90-rj"
+    },
+    {
+        "id": "XFv6XJ4Cwlg",
+        "title": "Sabato pomeriggio",
+        "artist": "Claudio Baglioni",
+        "album": "Sabato Pomeriggio/2nd New Packaging",
+        "year": "1975",
+        "thumbnail": "https://yt3.googleusercontent.com/qPxk-_2XHF5AXoElUrAFujfkNuy5JlIPdd0cUu-ymuIhHeh7TpKfO_aQbhbOvGtxNz5Yn49t_S2PdcCZ=w544-h544-l90-rj"
+    },
+    {
+        "id": "2Jt2b7iiMcA",
+        "title": "Getsemaní",
+        "artist": "Camilo Sesto",
+        "album": "Jesucristo Superstar",
+        "year": "1975",
+        "thumbnail": "https://yt3.googleusercontent.com/akh7fqZFaOoe4_mtKB5XWTx_KtTsVEg0L0Agx8niyqbN1jvTbnlK8Zsmdmo6gsJ0Wro-iLAVC4HBDXtDug=w544-h544-l90-rj"
+    },
+    {
+        "id": "47semXv2m4I",
+        "title": "El sur",
+        "artist": "Los Puntos",
+        "album": "Lo Mejor De Los Puntos",
+        "year": "1976",
+        "thumbnail": "https://yt3.googleusercontent.com/j2LFmGjB-Tfz4Y4lSl3jJArKp8ddleOJwEQrZDk1Fvxz2u6NCIpQcmerMDcPLffdK7YPolCz_6vNTeg8=w544-h544-s-l90-rj"
+    },
+    {
+        "id": "BlW8rblRbMw",
+        "title": "Europa (Earth's cry Heaven's smile)",
+        "artist": "Santana",
+        "album": "Amigos",
+        "year": "1976",
+        "thumbnail": "https://yt3.googleusercontent.com/zMTghaF3fGdNAI9I1TRb1_JnO1GtAHZhLt27StaDI5mQr6UuQCQPwm6Q4rnlilGyg6uupvGBAJrTGy9ODA=w544-h544-l90-rj"
+    },
+    {
+        "id": "9BEBXoZLPFs",
+        "title": "Sólo tú",
+        "artist": "Camilo Sesto",
+        "album": "Memorias",
+        "year": "1976",
+        "thumbnail": "https://yt3.googleusercontent.com/4ROzWOqyMoKb98S4Ia7sL1RgrAeZDSJ4Fe66Z330MvqY1ckTKYbzrsg-PL7oRWjBUQEiuZxwCJVEMF0K=w544-h544-l90-rj"
+    },
+    {
+        "id": "vWA0KrgmGDg",
+        "title": "Memorias",
+        "artist": "Camilo Sesto",
+        "album": "Memorias",
+        "year": "1976",
+        "thumbnail": "https://yt3.googleusercontent.com/4ROzWOqyMoKb98S4Ia7sL1RgrAeZDSJ4Fe66Z330MvqY1ckTKYbzrsg-PL7oRWjBUQEiuZxwCJVEMF0K=w544-h544-l90-rj"
+    },
+    {
+        "id": "xrR8LT2LX_w",
+        "title": "If You Leave Me Now",
+        "artist": "Chicago",
+        "album": "Chicago X",
+        "year": "1976",
+        "thumbnail": "https://yt3.googleusercontent.com/-NKXEVZ9W5jm3zXkXPM4BeJ7xYLNwJdEYGZq-zC0KXRPj49oTOHUhCi-KENZ6GbcVrRhvsXcOPR948Yh=w544-h544-l90-rj"
+    },
+    {
+        "id": "uGOCmLRfzhg",
+        "title": "Si...",
+        "artist": "José Luis Perales",
+        "album": "Por si quieres conocerme",
+        "year": "1976",
+        "thumbnail": "https://yt3.googleusercontent.com/ixv3qaiqJ338qhidTzUtc7PiAd8I9LuSsYMHq9Z_urJrboUgU3S3AGcldevZCienb4T1X5ZMzx5iZmtH=w544-h544-l90-rj"
+    },
+    {
+        "id": "3uXrg0ZNk6c",
+        "title": "Gavilán o paloma",
+        "artist": "Pablo Abraira",
+        "album": "30 de Febrero",
+        "year": "1977",
+        "thumbnail": "https://yt3.googleusercontent.com/uldIbKWmkz0KTXIoOrZza2SI2r9HyyAYmokwZqPRGuxmtnOGebAzKp-oDSOzft_TAASnw6P-6uW7RdoV=w544-h544-l90-rj"
+    },
+    {
+        "id": "lHn1p3s9-TU",
+        "title": "Mi buen amor",
+        "artist": "Camilo Sesto",
+        "album": "Rasgos",
+        "year": "1977",
+        "thumbnail": "https://yt3.googleusercontent.com/NtC3rE56evWcbwrYoEYqNFaA_k_SsdNs6zJo-qoyMI9IMfJNjeOpZBFow4wo4aiPT6J6gXn2ds1Udpeb=w544-h544-l90-rj"
+    },
+    {
+        "id": "kjvSAaRgt5I",
+        "title": "Te amo",
+        "artist": "Umberto Tozzi",
+        "album": "E' nell' aria…ti amo",
+        "year": "1977",
+        "thumbnail": "https://yt3.googleusercontent.com/9ciB9oClJuj6IFMQtmOzXdth8yJFcRUykaVDAMdNQKORE1YxSXANJVlMOa4NCDxP3RwGR21KEZwmBXXt=w544-h544-l90-rj"
+    },
+    {
+        "id": "lEHi5AXImLA",
+        "title": "Y no",
+        "artist": "Camilo Sesto",
+        "album": "Entre Amigos",
+        "year": "1977",
+        "thumbnail": "https://yt3.googleusercontent.com/rUwlcahk3wMk8LBb-xTS4JcyMtYaRCA5q-pzTF6Iihf6W2Bj6uo7Lzudi14Hj9qs5rSbxiBKqEfgeeL3=w544-h544-l90-rj"
+    },
+    {
+        "id": "UewvwnxN-Gk",
+        "title": "Amor mío ¿Cómo estás?",
+        "artist": "Miguel Bosé",
+        "album": "Miguel Bose",
+        "year": "1978",
+        "thumbnail": "https://yt3.googleusercontent.com/CiHC_MZzgNnaUmpFDRZ8Gu4W3TF_yh93T6Tckq8t4agqrJZShOO7UoTrAPWWPdIYSvoGaN4lw5x3r1ZL2Q=w544-h544-l90-rj"
+    },
+    {
+        "id": "GXeoHjFwLHU",
+        "title": "Cara de gitana",
+        "artist": "Daniel Magal",
+        "album": "Cara de Gitana",
+        "year": "1978",
+        "thumbnail": "https://yt3.googleusercontent.com/J8yVEwpotWFJ-AAbfqC4xazqjgB48CATz1RUzVa5RqkPtQ_pZw2UAfoMtjmGtEa-vkUDFCHk1aeP12nT=w544-h544-l90-rj"
+    },
+    {
+        "id": "c_qYYpBfNqc",
+        "title": "Necesito un trago",
+        "artist": "Tequila",
+        "album": "Matricula De Honor/New Booklet",
+        "year": "1978",
+        "thumbnail": "https://yt3.googleusercontent.com/70Qovo5cF4vvvZV66jLrLb0QaaOGPGB8LjTsNFOZqfL5AhODih1Tfb3h6Cev2HwlVDdWmQc7UpZJ8TgOdQ=w544-h544-l90-rj"
+    },
+    {
+        "id": "096vtqizpV0",
+        "title": "Fue tan poco tu cariño",
+        "artist": "Rocío Dúrcal",
+        "album": "Rocio Durcal Canta A Juan Gabriel",
+        "year": "1977",
+        "thumbnail": "https://yt3.googleusercontent.com/OH10k8yzAJKN9Zkp0JPJ1wfJRGOO_QLyjXBVAWeqRp_sw7E-g4NjWcTunAmZKc3u-bYrN3RBd0czUiAJGw=w544-h544-l90-rj"
+    },
+    {
+        "id": "rA6wmf-MUP8",
+        "title": "Rivers of Babylon",
+        "artist": "Boney M.",
+        "album": "Nightflight to Venus",
+        "year": "1978",
+        "thumbnail": "https://yt3.googleusercontent.com/QYCKdYb-q1OmjBjH3w-HhtA9--j8JtkIUfrE3G4-5tBmQKFr0gEgMaeiCkJ5Xh19IAX1fThIYhiFHPQ=w544-h544-s-l90-rj"
+    },
+    {
+        "id": "6XlqjaVSi5I",
+        "title": "Got A Feeling",
+        "artist": "Patrick Juvet",
+        "album": "Got A Feeling (I Love America)",
+        "year": "1978",
+        "thumbnail": "https://yt3.googleusercontent.com/T-mc7MIZNFgR75CEgvCO9dhj3COl55UzFtJP71Lt0MbvCJ7qXCIPC5qDs9oqr_uvVqI4H7eHYDD9VXSe=w544-h544-s-l90-rj"
+    },
+    {
+        "id": "e__Pp4FxsjU",
+        "title": "You're the One That I Want",
+        "artist": "John Travolta y Olivia Newton-John",
+        "album": "Grease (The Original Motion Picture Soundtrack)",
+        "year": "1978",
+        "thumbnail": "https://yt3.googleusercontent.com/kAxn1Kh8-bSohLh46kf36fi6pYs_JMYESgYqy4zSZDstmfsNrpbtzC_DHW1DuADTOMyNLfkFu6lpxcaC=w544-h544-l90-rj"
+    },
+    {
+        "id": "5Z0dxsFmX7c",
+        "title": "Rasputin",
+        "artist": "Boney M.",
+        "album": "Nightflight to Venus",
+        "year": "1978",
+        "thumbnail": "https://yt3.googleusercontent.com/QYCKdYb-q1OmjBjH3w-HhtA9--j8JtkIUfrE3G4-5tBmQKFr0gEgMaeiCkJ5Xh19IAX1fThIYhiFHPQ=w544-h544-s-l90-rj"
+    },
+    {
+        "id": "fD0h6flpi2Q",
+        "title": "It's Downtown",
+        "artist": "New Trolls",
+        "album": "Caro Papà (Original Motion Picture Soundtrack / Remastered 2022)",
+        "year": "1979",
+        "thumbnail": "https://yt3.googleusercontent.com/XBhihawPCq5YPFnMqnJDXYPtW3diTUW0b2qE8XDsXILYGI4e-Kc2M2HxphfwSzqN41SW1i4eLIQlxMo=w544-h544-l90-rj"
+    },
+    {
+        "id": "sCcq-DEbcS4",
+        "title": "One Chain (Don't make no prison)",
+        "artist": "Santana",
+        "album": "Inner Secrets",
+        "year": "1978",
+        "thumbnail": "https://yt3.googleusercontent.com/X50TJidyKyiKytdodWv5ERyxdUdV31baHYhwyt8ehUcG51VDcGD3qN7uZV37jOa9QG0rKRvW5u3U_Ez0=w544-h544-l90-rj"
+    },
+    {
+        "id": "7-F8wkjKWg8",
+        "title": "Y.M.C.A.",
+        "artist": "Village People",
+        "album": "YMCA (Original Version 1978)",
+        "year": "1978",
+        "thumbnail": "https://yt3.googleusercontent.com/OA0f9btego6gphLE0OQvp-DELHnqTOd-rcxBC3YJAACOKQ7iMnmlZ_m6uQ6zXyG2M2rF2B7rYxGbloL4=w544-h544-l90-rj"
+    },
+    {
+        "id": "BmvfFNeiJT4",
+        "title": "El amor de mi vida",
+        "artist": "Camilo Sesto",
+        "album": "Sentimientos",
+        "year": "1978",
+        "thumbnail": "https://yt3.googleusercontent.com/AjM0A42AJkgyYrHAEuUm6T_BaV47ZnJHM_l_wp1Eu1A3L6RexKm2IrqrYNcNFOoguT8FOrUuQNopeGw=w544-h544-l90-rj"
+    },
+    {
+        "id": "6F9N-6ITFnA",
+        "title": "Da Ya Think I'm Sexy?",
+        "artist": "Rod Stewart",
+        "album": "Blondes Have More Fun",
+        "year": "1978",
+        "thumbnail": "https://yt3.googleusercontent.com/eLD8dXaxo1z0JzDU7M_-sfubnQC4V1v3rRjpcEJncIw-tUmpRGwuPCWOdhhFfsENrGSBPunvJZt_utCmaQ=w544-h544-s-l90-rj"
+    },
+    {
+        "id": "gdqVP35IQqQ",
+        "title": "Too Much Heaven",
+        "artist": "Bee Gees",
+        "album": "Spirits Having Flown",
+        "year": "1979",
+        "thumbnail": "https://yt3.googleusercontent.com/ZVNkzevhFbuPg__RM09pEMWG4qO0e_krtR8cRK1LeoEI3oOIo32D9qIb6zz7B-bTSNdn2bT_Mv6EGwEh-g=w544-h544-l90-rj"
+    },
+    {
+        "id": "JOMmZ1csBgI",
+        "title": "Una historia",
+        "artist": "Triana",
+        "album": "Sombra y Luz",
+        "year": "1979",
+        "thumbnail": "https://yt3.googleusercontent.com/s4q58yXvNaLOnhpYtRM1_Q0-OBwqVk1mAz95Y1R0gsxQkkq4a3QZTlkP_jWUujUuLKA1EHV9c2BtdAKAIQ=w544-h544-s-l90-rj"
+    },
+    {
+        "id": "WFd-Yk73U_o",
+        "title": "Tragedy",
+        "artist": "Bee Gees",
+        "album": "Spirits Having Flown",
+        "year": "1979",
+        "thumbnail": "https://yt3.googleusercontent.com/ZVNkzevhFbuPg__RM09pEMWG4qO0e_krtR8cRK1LeoEI3oOIo32D9qIb6zz7B-bTSNdn2bT_Mv6EGwEh-g=w544-h544-l90-rj"
+    },
+    {
+        "id": "vb5a-GYty-o",
+        "title": "Born to Be Alive",
+        "artist": "Patrick Hernandez",
+        "album": "Born to Be Alive (The Original)",
+        "year": "1978",
+        "thumbnail": "https://yt3.googleusercontent.com/YLi8koduyhMz88Wi7VKTgjgidoa6oUfNycOgcXKP69zhC22zRihpl1Fq3yI5Fho0302auHAOwtuxSmWF=w544-h544-l90-rj"
+    },
+    {
+        "id": "PJ92wvhp8y0",
+        "title": "Súper, Súperman",
+        "artist": "Miguel Bosé",
+        "album": "Chicas!",
+        "year": "1979",
+        "thumbnail": "https://yt3.googleusercontent.com/AzpisXzL4-1mdTAUQre0XOH-Q9QNKNaG3CxUpxldWI1qrPCLFeA8aj1yKdnv3O55e0yOjI_5j5Wb-V9z=w544-h544-s-l90-rj"
+    },
+    {
+        "id": "puka2Y4ANfw",
+        "title": "Soy un corazón tendido al sol",
+        "artist": "Víctor Manuel",
+        "album": "Soy Un Corazon Tendido Al Sol Y Otros Grandes Exitos",
+        "year": "1978",
+        "thumbnail": "https://yt3.googleusercontent.com/3VXbejatu1SrpXBACqhgFLYgOwGqZ67V8b82cx1wVIAz9kqMSrUd4LCP1GjQK7UacUQVgQABJIOCz9GZ=w544-h544-l90-rj"
+    },
+    {
+        "id": "30ECJ1P2oC0",
+        "title": "Me llamas/El amor",
+        "artist": "José Luis Perales",
+        "album": "Tiempo de otoño",
+        "year": "1979",
+        "thumbnail": "https://yt3.googleusercontent.com/hRZG3SEue8JswY-MA_AnaA2ejJfddfKlmWAo-dwtvR8nCfUvrAEmMMc2yNMXWIQsv43TqHD2_jJ2QRdN=w544-h544-l90-rj"
+    },
+    {
+        "id": "NdxLnhsAzek",
+        "title": "Lady Writer",
+        "artist": "Dire Straits",
+        "album": "Communiqué",
+        "year": "1979",
+        "thumbnail": "https://yt3.googleusercontent.com/ITU3s1TZR3MD8LfYro6iVmmmoU3z8_MhqfhlQt-69Hhli71l5gpbI-HZhgM-3XjxJAXY8zGXs5KW3CNj=w544-h544-s-l90-rj"
+    },
+    {
+        "id": "tZWlO9sAKEk",
+        "title": "Agapimu",
+        "artist": "Ana Belén",
+        "album": "Ana",
+        "year": "1979",
+        "thumbnail": "https://yt3.googleusercontent.com/-wA0UGz54-6_LHQoEWivqqOYK2qekYH3zCKBp-V1MLjhYWaAPIOFOpCnumg-dGN0JzQgt5PqNqUVr0yNbQ=w544-h544-l90-rj"
+    },
+    {
+        "id": "U0Cy1hKInsU",
+        "title": "Me vuelvo loco",
+        "artist": "Tequila",
+        "album": "Rock And Roll/New Booklet",
+        "year": "1979",
+        "thumbnail": "https://yt3.googleusercontent.com/LFp2a15OxuM-dnmeBv8n31IMnB00oqbRCKVSVtQxnhaHyrhGn-1hb5Py-PlUWq86wu_XYEO1AMRTF0Ca=w544-h544-l90-rj"
+    },
+    {
+        "id": "WADvntIVofw",
+        "title": "La culpa ha sido mía",
+        "artist": "Camilo Sesto",
+        "album": "Horas de Amor",
+        "year": "1979",
+        "thumbnail": "https://yt3.googleusercontent.com/qKpXncChKPGDZgkSw-ecbsy3SxfNQXCSsTSlFXlbCLlY8HK6VsVyskixz5CNmuGUp_AS9yJOnGOqTzAkmw=w544-h544-l90-rj"
+    },
+    {
+        "id": "CKJnZaSv9o4",
+        "title": "Como yo te amo",
+        "artist": "Rocío Jurado",
+        "album": "Señora",
+        "year": "1979",
+        "thumbnail": "https://yt3.googleusercontent.com/O2lbJoz0nl4XnFdCYiq6OjmoVMYNvDAFApsAAzfmykbhzjwNwYrztlv8AbeEmEcYKS65hjMph3uZkhQ=w544-h544-l90-rj"
+    },
+    {
+        "id": "Teh1lqIq-u8",
+        "title": "Desde mi libertad",
+        "artist": "Ana Belén",
+        "album": "Ana",
+        "year": "1979",
+        "thumbnail": "https://yt3.googleusercontent.com/-wA0UGz54-6_LHQoEWivqqOYK2qekYH3zCKBp-V1MLjhYWaAPIOFOpCnumg-dGN0JzQgt5PqNqUVr0yNbQ=w544-h544-l90-rj"
+    },
+    {
+        "id": "2nFWgBGfkuc",
+        "title": "Morir de amor",
+        "artist": "Miguel Bosé",
+        "album": "Lo Esencial de Miguel Bose",
+        "year": "1978",
+        "thumbnail": "https://yt3.googleusercontent.com/imZ-Rhr3qPyAEwYXZJ2qMz3ECKMRNK9ywFx0P9CQNzOzZnbLWt_ZDaBXyjtIqd6PpTCHdWL6ZqkbDDuWFQ=w544-h544-l90-rj"
+    },
+    {
+        "id": "PtVTV9Wuxm4",
+        "title": "Lloras",
+        "artist": "Don McLean",
+        "album": "Chain Lightning",
+        "year": "1978",
+        "thumbnail": "https://yt3.googleusercontent.com/TJOAjXYTJxlMWSlerYOiusYhMt_jPcpVSuUeD5N2SD2jdqZgdz_CmQZaP3Q2L91wHzKZqC7dQ_TOqT4V=w544-h544-l90-rj"
+    },
+    {
+        "id": "NF0wRPtzO1o",
+        "title": "Amar es algo más",
+        "artist": "José Luis Rodríguez \"El Puma\"",
+        "album": "Una Voz - Un Idolo",
+        "year": "1974",
+        "thumbnail": "https://yt3.googleusercontent.com/k5ycFi2nUigFrnjwVB0bFa_7nZNiTUCsT68hrQ9tSg2M_APNbaIiRREFAyGiXp8bQyvrILs_e92b42YY=w544-h544-l90-rj"
+    },
+    {
+        "id": "xRK33-dd7nI",
+        "title": "Pavo real",
+        "artist": "José Luis Rodríguez \"El Puma\"",
+        "album": "Lo Mejor De José Luis Rodríguez",
+        "year": "1979",
+        "thumbnail": "https://yt3.googleusercontent.com/PSCdelHFIP9OvO7KL5XjiMfrX489oOgxbS7FW-G1_c-XsO2F9gvsE7aMn0In4wu4pjneDTRuC7BNKPs=w544-h544-l90-rj"
+    },
+    {
+        "id": "c8WXhF_tcHA",
+        "title": "Un toque de locura",
+        "artist": "José Luis Rodríguez \"El Puma\"",
+        "album": "Una Voz - Un Idolo",
+        "year": "1974",
+        "thumbnail": "https://yt3.googleusercontent.com/k5ycFi2nUigFrnjwVB0bFa_7nZNiTUCsT68hrQ9tSg2M_APNbaIiRREFAyGiXp8bQyvrILs_e92b42YY=w544-h544-l90-rj"
+    },
+    {
+        "id": "ZcX-v0iE_6A",
+        "title": "Dueño de nada",
+        "artist": "José Luis Rodríguez \"El Puma\"",
+        "album": "Lo Mejor De José Luis Rodríguez",
+        "year": "1979",
+        "thumbnail": "https://yt3.googleusercontent.com/PSCdelHFIP9OvO7KL5XjiMfrX489oOgxbS7FW-G1_c-XsO2F9gvsE7aMn0In4wu4pjneDTRuC7BNKPs=w544-h544-l90-rj"
+    },
+    {
+        "id": "1moj4g04Lyk",
+        "title": "Bravo muchachos",
+        "artist": "Miguel Bosé",
+        "album": "Esencial Miguel Bose",
+        "year": "1978",
+        "thumbnail": "https://yt3.googleusercontent.com/i00MyfH8GLOvG66LMLyx8ifuwiZwcjuGXFpu8lvWFnNOow8ot3yH2fcfNw0zk_NQ84Cq9ZmRqTSMNMTc=w544-h544-s-l90-rj"
+    },
+    {
+        "id": "ddXqqo0jtWg",
+        "title": "The Woman in you",
+        "artist": "Bee Gees",
+        "album": "Staying Alive (Original Motion Picture Soundtrack)",
+        "year": "1977",
+        "thumbnail": "https://yt3.googleusercontent.com/_uMmjd35dKSmPC2YsdUPgq1DHBM8_fIaK2VQlT2t6hO76dULNn7To4X2Mr6lurXG0SClysnQPl5dnME9=w544-h544-l90-rj"
+    }
+]

@@ -25,15 +25,7 @@ export async function gameStart(mode, categoriesSelected) {
 export async function downloadSong(song) {
     // DOWNLOAD SONG
     const params = new URLSearchParams();
-
-
-    // Offline testing
-    const offline_songs = ["frjdcnINxxU", "AEz6K83bq-4", "Qv71wGCKBA0"];
-    if (offline_songs.includes(song.id)) {
-        params.append("url", song.id);
-    }
-
-
+    params.append("url", song.id);
 
     const response = await fetch(`/download?${params}`);
     const resultSong = await response.json();

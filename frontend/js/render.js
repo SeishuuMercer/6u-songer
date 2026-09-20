@@ -4,8 +4,8 @@ import { createCassette } from "./components.js";
 const visualPlayer = document.getElementById('visual-player');
 export let cassetteContainer = document.getElementById('cassette-container');
 
-export function renderSongInfo(song) {
-    const info = createSongInfo(song);
+export function renderSongInfo(song, category) {
+    const info = createSongInfo(song, category);
     const container = document.getElementById("song-info-container");
     // Empty previous song info
     Array.from(container.children).forEach(kid => {

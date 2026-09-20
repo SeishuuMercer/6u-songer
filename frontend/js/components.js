@@ -1,4 +1,4 @@
-export function createSongInfo(song) {
+export function createSongInfo(song, category) {
 
     // Container
     const info = document.createElement("div");
@@ -69,7 +69,10 @@ export function createSongInfo(song) {
     const albumButton = document.createElement("button");
     albumButton.classList.add("info-button");
     albumButton.id = "info-album-button";
-    albumButton.textContent = "Álbum";
+        // change album text depending on the category
+    if (["goty"].includes(category)) {albumButton.textContent = "Videojuego";}
+    else if (category === "offline") {albumButton.textContent = "Álbum (offline)";}
+    else {albumButton.textContent = "Álbum";}
     albumContainer.appendChild(albumButton);
 
     const album = document.createElement("p");

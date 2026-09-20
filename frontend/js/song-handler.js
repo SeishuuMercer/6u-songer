@@ -8,9 +8,13 @@ const startGameButton = document.getElementById('start-game');
 const newSongButton = document.getElementById('new-song');
 const audioElement = document.getElementById('audio-element');
 let songsJson = [];
+let actualCategoryIndex = 0;
+let actualCategoryName = "";
+let actualCategory = {};
 let actualSong = {};
+let usedSongs = [];
 
-const songsData = JSON.parse(sessionStorage.getItem("songsData"))[0]; // resulting songs from the category selection
+const songsData = JSON.parse(sessionStorage.getItem("songsData")); // resulting songs from the categories selection
 console.log("GAME SONGS:"); console.log(songsData);
 
 function getRandomInt(max) {return Math.floor(Math.random()*max)};
@@ -30,15 +34,24 @@ newSongButton.addEventListener('click', () => {
 
 
 async function loadNewSong() {
-    actualSong = songsData[getRandomInt(songsData.length)];
-    console.log("actual_song:"); console.log(actualSong);
+    actualCategoryIndex = getRandomInt(songsData.length); // Int
+    actualCategory = songsData[actualCategoryIndex]; // Object {}
+    actualCategoryName = Object.keys(actualCategory)[0]; // String ""
+    actualSong = actualCategory[actualCategoryName][getRandomInt(actualCategory[actualCategoryName].length)]; // Object {}
 
-    const downloadedSong = await downloadSong(actualSong);
-
-    changeAudio();
-    renderSongInfo(actualSong);
-    updateButtonsListener();
-    enableButtons();
-    renderCassette();
-    updateVisualPlayerProgress("moving-seek-slider");
+    if (usedSongs.includes(actualSong.id)) { // avoid repeating songs
+        console.log("REPETIDO");
+        // loadNewSong()
+    } else {
+        usedSongs.push(actualCategoryName[actualSong.id]);
+        const downloadedSong = await downloadSong(actualSong);
+        
+        changeAudio();
+        renderSongInfo(actualSong, actualCategoryName);
+        updateButtonsListener();
+        enableButtons();
+        renderCassette();
+        updateVisualPlayerProgress("moving-seek-slider");
+    }
+    console.log("usedSongs:"); console.log(usedSongs);
 }
