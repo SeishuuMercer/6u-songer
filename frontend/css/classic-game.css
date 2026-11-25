@@ -1,8 +1,8 @@
 /* VISUAL PLAYER (CASSETTE) */
 #visual-player {
     position: relative;
-    width: 500px;
-    height: 300px;
+    width: 400px;
+    height: 250px;
 }
 
 #cassette-container {
@@ -10,6 +10,7 @@
     max-height: 100%;
     max-width: 100%;
     aspect-ratio: 10/6.5;
+    margin: auto;
 }
 #cassette-container > * {
     position: absolute;
@@ -44,4 +45,11 @@
 .cassette-tape.right {
     width: var(--tape-right-progress);
     left: 71.5%;
+}
+
+.cassette-background { /* Temp background */
+    background-color: lightgrey;
+    height: 70%;
+    width: 50%;
+    justify-self: center;
 }

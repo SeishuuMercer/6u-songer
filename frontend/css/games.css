@@ -3,60 +3,34 @@
     --light-yellow: rgb(245, 245, 215);
     --light-green: rgb(215,245,215);
     --light-blue: rgb(215,215,245);
-    --dark-red: rgb(100,50,50);
-    --dark-yellow: rgb(100,100,50);
-    --dark-green: rgb(50,100,50);
-    --dark-blue: rgb(50,50,100);
-    --darker-red: rgb(90,45,45);
-    --darker-yellow: rgb(90,90,45);
-    --darker-green: rgb(45,90,45);
-    --darker-blue: rgb(45,45,90);
+    --dark-red: hsl(0, 35%, 45%);
+    --dark-yellow: hsl(60, 35%, 45%);
+    --dark-green: hsl(120, 35%, 45%);
+    --dark-blue: hsl(240, 35%, 45%);
+    --darker-red: hsl(0, 30%, 40%);
+    --darker-yellow: hsl(60, 30%, 40%);
+    --darker-green: hsl(120, 30%, 40%);
+    --darker-blue: hsl(240, 30%, 40%);
 }
 
-
-
-/* AUDIO-PLAYER */
-input[type="range"] {
-    accent-color: black;
+body {
+    height: 100vh;
+    background:
+    url("/static/assets//background/background-left.webp"),
+    url("/static/assets//background/background-right.webp"),
+    url("/static/assets//background/background.webp");
+    background-repeat: no-repeat, no-repeat, no-repeat;
+    background-position: left, right, center;
 }
-/*input[type="range"]#seek-slider::before {
-    position: absolute;
-    content: "";
-    top: 8px;
-    left: 0;
-    width: var(--seek-before-width);
-    height: 3px;
-    background-color: #007db5;
-    cursor: pointer;
-}
-input[type="range"]#volume-slider::before {
-    position: absolute;
-    content: "";
-    top: 12px;
-    left: 0;
-    width: var(--volume-before-width);
-    height: 3px;
-    background-color: #7c00b5;
-    cursor: pointer;
-}*/
 
-#audio-player-container {
-    user-select: none;
-}
-#audio-player-container > button {
+.container {
+    height: 100vh;
+    align-content: center;
+    place-items: center;
     color: white;
-    background-color: #222;
-    border: 1px solid white;
-    border-radius: 50%;
-    width: 30px;
-    aspect-ratio: 1/1;
-    padding: 5px;
-    align-items: center;
-    cursor: pointer;
 }
-#audio-player-container > button:disabled {
-    opacity: 50%;
-    cursor: default;
+.container > div {
+    margin-bottom: 25px;
 }
 
 
@@ -64,13 +38,15 @@ input[type="range"]#volume-slider::before {
 /* SONG INFO */
 #song-info-container {
     height: 250px;
+    background-color: rgba(0, 0, 0, 0.2);
+    border-radius: 1em;
+    padding: 25px;
 }
 
 #info-container {
-    border: 1px solid black;
-    height: 100%;
-    aspect-ratio: 3 / 1;
     display: flex;
+    height: 100%;
+    aspect-ratio: 7 / 2;
     flex-direction: column;
     flex-wrap: wrap;
     align-content: center;
@@ -78,8 +54,8 @@ input[type="range"]#volume-slider::before {
 }
 
 .info-attribute {
-    position: relative;
     display: flex;
+    position: relative;
     width: 31%;
     height: 41%;
     margin: 1%;
@@ -98,16 +74,17 @@ input[type="range"]#volume-slider::before {
 
 .info-button {
     position: absolute;
-    background-color: #444;
-    color: #eee;
+    background-color: hsl(0, 0%, 40%);
+    color: white;
     width: 100%;
     height: 100%;
     font-weight: bold;
     font-size: 1.5em;
+    letter-spacing: 0.02em;
     z-index: 2;
 }
 .info-button:hover {
-    background-color: #333;
+    background-color: hsl(0, 0%, 35%);
     width: 102%;
     height: 102%;
     font-size: 1.6em;
@@ -168,4 +145,53 @@ input[type="range"]#volume-slider::before {
 }
 #info-year {
     background-color: var(--light-yellow);
+}
+
+
+
+/* AUDIO-PLAYER */
+input[type="range"] {
+    accent-color: black;
+}
+/*input[type="range"]#seek-slider::before {
+    position: absolute;
+    content: "";
+    top: 8px;
+    left: 0;
+    width: var(--seek-before-width);
+    height: 3px;
+    background-color: #007db5;
+    cursor: pointer;
+}
+input[type="range"]#volume-slider::before {
+    position: absolute;
+    content: "";
+    top: 12px;
+    left: 0;
+    width: var(--volume-before-width);
+    height: 3px;
+    background-color: #7c00b5;
+    cursor: pointer;
+}*/
+
+#audio-player-container {
+    user-select: none;
+    background-color: rgba(0, 0, 0, 0.2);
+    border-radius: 1em;
+    padding: 25px;
+}
+#audio-player-container > button {
+    color: white;
+    background-color: #222;
+    border: 2px solid hsl(0, 0%, 65%);
+    border-radius: 50%;
+    height: 50px;
+    aspect-ratio: 1/1;
+    padding: 10px;
+    align-items: center;
+    cursor: pointer;
+}
+#audio-player-container > button:disabled {
+    opacity: 50%;
+    cursor: default;
 }
