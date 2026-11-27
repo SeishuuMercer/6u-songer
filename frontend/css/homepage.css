@@ -6,7 +6,7 @@
 
 body {
     height: 100vh;
-    background: radial-gradient(at top right, hsl(270 50% 90% / 1), hsl(0 10% 40% / 1));
+    background: radial-gradient(at top right, hsl(270 100% 90% / 1), hsl(0 40% 45% / 1));
 }
 
 
