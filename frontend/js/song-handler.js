@@ -4,7 +4,6 @@ import { updateVisualPlayerProgress } from "./visual-players.js";
 import { downloadSong } from "./api.js";
 
 const audioPlayerContainer = document.getElementById('audio-player-container');
-const startGameButton = document.getElementById('start-game');
 const newSongButton = document.getElementById('new-song');
 const audioElement = document.getElementById('audio-element');
 let songsJson = [];
@@ -35,7 +34,6 @@ newSongButton.addEventListener('click', () => {
 
 async function loadNewSong() {
     
-    console.log(songsData.length);
     if (!songsData.length > 0) { // Avoid repeating songs
         console.log("¡NO QUEDAN MÁS CANCIONES!");
     } else {

@@ -1,3 +1,9 @@
+* {
+    font-family: 'RedHatDisplay';
+}
+
+
+
 /* VISUAL PLAYER (CASSETTE) */
 #visual-player {
     position: relative;
@@ -20,14 +26,14 @@
 
 .cassette-reel {
     width: 12%;
-    top: 33%;
+    top: 32%;
 }
 .cassette-reel.left {
-    left: 22.5%;
+    left: 22%;
     rotate: var(--reel-rotation);
 }
 .cassette-reel.right {
-    left: 65.5%;
+    left: 63%;
     rotate: var(--reel-rotation);
 }
 
@@ -40,11 +46,11 @@
 }
 .cassette-tape.left {
     width: var(--tape-left-progress); /* Between 18% and 42% */
-    left: 28.5%;
+    left: 28%;
 }
 .cassette-tape.right {
     width: var(--tape-right-progress);
-    left: 71.5%;
+    left: 69%;
 }
 
 .cassette-background { /* Temp background */
@@ -53,3 +59,5 @@
     width: 50%;
     justify-self: center;
 }
+
+/* Animation for loading */

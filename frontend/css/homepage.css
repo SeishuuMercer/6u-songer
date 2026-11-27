@@ -4,17 +4,27 @@
     --category-hsl-2: 70%, 87%;
 }
 
+body {
+    height: 100vh;
+    background: radial-gradient(at top right, hsl(270 50% 90% / 1), hsl(0 10% 40% / 1));
+}
+
 
 
 /* CONTAINERS */
 .container {
+    display: flex;
+    height: 100%;
     width: 80%;
     margin: 0 auto;
+    justify-content: center;
+    align-items: center;
     font-size: 1.2em;
 }
 
 #classic-container {
     width: 46%;
+    background-color: white;
     border: 3px solid grey;
     border-radius: 20px;
     margin: 40px auto;
