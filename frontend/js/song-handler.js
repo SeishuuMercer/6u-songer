@@ -1,4 +1,4 @@
-import { stopSong, setIsFullDuration, disableButtons, enableButtons, updateButtonsListener } from "./audio-player.js";
+import { stopSong, setIsFullDuration, disableButtons, enableButtons, updateButtonsListener, checkNewSongLoaded } from "./audio-player.js";
 import { renderSongInfo, renderCassette } from "./render.js";
 import { updateVisualPlayerProgress } from "./visual-players.js";
 import { downloadSong } from "./api.js";
@@ -37,6 +37,8 @@ async function loadNewSong() {
     if (!songsData.length > 0) { // Avoid repeating songs
         console.log("¡NO QUEDAN MÁS CANCIONES!");
     } else {
+        disableButtons();
+
         actualCategoryIndex = getRandomInt(songsData.length); // Int
         actualCategory = songsData[actualCategoryIndex]; // Object {}
         actualCategoryName = Object.keys(actualCategory)[0]; // String ""
@@ -50,6 +52,7 @@ async function loadNewSong() {
         enableButtons();
         renderCassette();
         updateVisualPlayerProgress("moving-seek-slider");
+        checkNewSongLoaded();
 
         // Remove song from category:
         actualSongIndex = songsData[actualCategoryIndex][actualCategoryName].indexOf(actualSong);
@@ -65,3 +68,4 @@ async function loadNewSong() {
         console.log("songsData:"); console.log(songsData);
     }
 }
+loadNewSong();

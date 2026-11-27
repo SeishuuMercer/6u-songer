@@ -1,3 +1,4 @@
+import { cassetteContainer } from "./render.js";
 import { updateVisualPlayerProgress } from "./visual-players.js";
 
 const audioPlayerContainer = document.getElementById('audio-player-container');
@@ -18,8 +19,15 @@ const muteIcon = muteButton.querySelector('#mute-icon');
 let playState = 'pause';
 let muteState = 'unmute';
 export let isFullDuration = false;
-let totalDuration = 30.05;
+let totalDuration = 30.49;
 let disableableButtons = [];
+
+// Variables for when loading a new song
+const allButtons = document.getElementsByTagName('button');
+const allInputs = document.getElementsByTagName('input');
+const newSongButton = document.getElementById('new-song');
+const loadingCircles = document.getElementsByClassName('loading-circle');
+const visualPlayer = document.getElementById('visual-player');
 
 // I was using this a lot of times, so I got it out of the event listener and created a variable
 const pauseAudio = () => {
@@ -97,21 +105,34 @@ extraTimeButton.addEventListener('click', () => {
 
 /* HANDLE INFO BUTTONS */
 // disable/enable buttons and inputs when loading a new song
-Array.from(audioPlayerContainer.children).forEach(element => {
-    if (['BUTTON', 'INPUT'].includes(element.tagName)) {
-        disableableButtons.push(element);
-    }
+Array.from(allButtons).forEach(element => {
+    disableableButtons.push(element);
+});
+Array.from(allInputs).forEach(element => {
+    disableableButtons.push(element);
 });
 
 export function disableButtons() {
-    disableableButtons.forEach(button => {
+    // Disable all buttons
+    disableableButtons.forEach(button => {button.setAttribute("disabled", "");});
+    // Animate visual-player
+    visualPlayer.classList.add("loading");
+    // Show loading circle
+    Array.from(loadingCircles).forEach(element => {element.classList.remove("hidden");});
+    // Toggle text from newSongButton
+    Array.from(newSongButton.children).forEach(button => {button.classList.toggle("hidden");});
+
+    // Show and disable 'infoButtons'
+    Array.from(infoButtons).forEach(button => {
         button.setAttribute("disabled", "");
-    });
+        button.classList.remove("hidden");
+    })
 }
 export function enableButtons() {
-    disableableButtons.forEach(button => {
-        button.removeAttribute("disabled");
-    });
+    disableableButtons.forEach(button => {button.removeAttribute("disabled");});
+    visualPlayer.classList.remove("loading");
+    Array.from(loadingCircles).forEach(element => {element.classList.add("hidden");});
+    Array.from(newSongButton.children).forEach(element => {element.classList.toggle("hidden");});
 }
 
 // update buttons when new song is loaded
@@ -217,18 +238,27 @@ export function setIsFullDuration(bool) {isFullDuration = bool} // true or false
 
 function newSongLoaded() {
     if (isFullDuration) {
-        // totalDuration = audio.duration
-        console.log("ASDFGHJKL");
+        totalDuration = audio.duration;
     } else {totalDuration = audio.duration / 2}
     displayDuration();
     setSliderMax();
     updateVisualPlayerProgress();
 }
 
-if (audio.readyState > 0) {
-    newSongLoaded();
-} else {
-    audio.addEventListener('loadedmetadata', () => {
+export function checkNewSongLoaded() {
+    if (audio.readyState > 0) {
         newSongLoaded();
-    });
+    } else {
+        audio.addEventListener('loadedmetadata', () => {
+            newSongLoaded();
+        });
+    }
 }
+checkNewSongLoaded();
+
+
+
+
+visualPlayer.addEventListener('click', () => {
+    disableButtons();
+})

@@ -29,7 +29,9 @@ body {
 .container > div {
     margin-bottom: 25px;
 }
-
+.container *:disabled {
+    cursor: not-allowed !important;
+}
 
 
 /* SONG INFO */
@@ -86,6 +88,10 @@ body {
     width: 102%;
     height: 102%;
     font-size: 1.5em;
+}
+.info-button:disabled {
+    background-color: hsl(0, 0%, 35%) !important;
+    color: transparent;
 }
 /* .info-button:focus {
     width: 100%;
@@ -194,7 +200,11 @@ input[type="range"]#volume-slider::before {
 }
 #audio-player-container > button:disabled {
     opacity: 50%;
-    cursor: default;
+}
+
+.time, #volume-output {
+    display: inline-block;
+    width: 40px;
 }
 
 
@@ -207,6 +217,25 @@ input[type="range"]#volume-slider::before {
     font-size: large;
     font-weight: bold;
     background: linear-gradient(45deg, hsl(40, 60%, 90%), hsl(220, 60%, 90%));
+}
+
+
+
+/* LOADING SONG */
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+.loading-circle {
+    border: 10px solid grey;
+    border-top-color: hsl(180 50% 70% / 1);
+    border-radius: 50%;
+    height: 40%;
+    aspect-ratio: 1 / 1;
+    z-index: 3;
+}
+.loading-circle:not(.hidden) {
+    animation: spin 1s infinite linear;
 }
 
 

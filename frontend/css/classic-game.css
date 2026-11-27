@@ -60,4 +60,15 @@
     justify-self: center;
 }
 
-/* Animation for loading */
+/* LOADING A NEW SONG */
+@keyframes visual-player-loading {
+    0% {transform: scale(100%);}
+    50% {transform: scale(95%);}
+    100% {transform: scale(100%);}
+}
+
+#visual-player.loading {
+    opacity: 0.6;
+    filter: grayscale(1) brightness(0.7);
+    animation: visual-player-loading 1s infinite linear;
+}
