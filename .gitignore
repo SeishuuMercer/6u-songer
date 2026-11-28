@@ -16,7 +16,6 @@ __pycache__/
 
 # songs
 frontend/assets/classic-songs/offline*
-frontend/assets/fonts*
 downloads/
 
 # admin-tests
