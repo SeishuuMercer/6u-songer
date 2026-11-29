@@ -15,13 +15,16 @@
 
 body {
     height: 100vh;
-    background: url("/static/assets/background/background.webp");
+    /* background: url("/static/assets/background/background.webp"); */
+    background:
+        radial-gradient(at top right, hsl(55, 60%, 50%) 0%, hsl(315, 40%, 50%) 50%, hsl(215, 60%, 50%) 100%);
     background-repeat: no-repeat;
     background-position: center;
+    background-size: 100%;
 }
 
 .container {
-    height: 100vh;
+    height: 100%;
     align-content: center;
     place-items: center;
     color: white;
@@ -246,38 +249,52 @@ input[type="range"]#volume-slider::before {
     top: 0;
     z-index: -1;
 }
-#bg-side-container * {
+#bg-side-container div {
+    width: 100%;
     position: inherit;
+    background-repeat: repeat-y;
 }
-#bg-side-container img {
+#bg-side-container > div > div {
     height: 200%;
-    left: inherit;
-    right: inherit;
+    background-size: auto 50%;
 }
 
-.bg-left-container {
+.bg-left-container div {
     left: 0;
+    background-position-x: left;
 }
 
-.bg-right-container {
-    right: 0;
-}
-.bg-right-container img {
-    transform: scaleX(-1);
+.bg-right-container div {
+    left: 0;
+    background-position-x: right;
 }
 
-@keyframes bg-move-up {
-    from {top: 0;}
-    to {top: -100%;}
-}
 @keyframes bg-move-down {
-    from {top: -100%;}
-    to {top: 0;}
+    from {transform: translateY(0);}
+    to {transform: translateY(-50%);}
+}
+@keyframes bg-move-up {
+    from {transform: translateY(-50%);}
+    to {transform: translateY(0);}
 }
 
-.bg-side-1 {
-    animation: 30s infinite linear bg-move-up;
+.bg-side-1-left {
+    background: url("/static/assets/background/bg-side-1-left.webp");
+    animation: 30s infinite linear bg-move-down;
 }
-.bg-side-2 {
+.bg-side-2-left {
+    background: url("/static/assets/background/bg-side-2-left.webp");
+    animation: 55s infinite linear bg-move-up;
+}
+.bg-side-1-right {
+    background: url("/static/assets/background/bg-side-1-right.webp");
+    animation: 35s infinite linear bg-move-up;
+}
+.bg-side-2-right {
+    background: url("/static/assets/background/bg-side-2-right.webp");
     animation: 60s infinite linear bg-move-down;
 }
+
+/* background-repeat: repeat-y, repeat-y, repeat-y, repeat-y, no-repeat;
+background-position: left, left top 25vh, right top 50vh, right top 75vh, center;
+background-size: contain, contain, contain, contain, 100%; */

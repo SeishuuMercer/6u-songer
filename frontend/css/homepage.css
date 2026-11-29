@@ -23,7 +23,7 @@ body {
 }
 
 #classic-container {
-    width: 46%;
+    /* width: 46%; */
     background-color: white;
     border: 3px solid grey;
     border-radius: 20px;
