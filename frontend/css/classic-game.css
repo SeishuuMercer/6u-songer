@@ -48,10 +48,11 @@
 }
 
 .cassette-background { /* Temp background */
-    background-color: lightgrey;
+    background-color: #999;
     height: 70%;
     width: 50%;
     justify-self: center;
+    box-shadow: 55px 105px 0px #777 inset;
 }
 
 /* LOADING A NEW SONG */

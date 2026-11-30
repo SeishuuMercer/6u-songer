@@ -108,6 +108,10 @@ export function createCassette() {
     const cassetteContainer = document.createElement("div");
     cassetteContainer.id = "cassette-container";
 
+    const cassetteBackground = document.createElement("div");
+    cassetteBackground.classList.add("cassette-background");
+    cassetteContainer.append(cassetteBackground);
+
     const cassetteTapeLeft = document.createElement("div");
     cassetteTapeLeft.classList.add("cassette-tape", "left");
     const cassetteTapeRight = document.createElement("div");

@@ -39,17 +39,24 @@ body {
 
 /* SONG INFO */
 #song-info-container {
-    display: flex;
     justify-content: center;
-    height: 30%;
+    height: 300px;
     background-color: rgba(0, 0, 0, 0.2);
     border-radius: 1em;
-    padding: 25px;
+    padding: 2%;
 }
 
 #info-container {
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    grid-template-areas: 
+        'title  thumb album'
+        'artist thumb year';
+    grid-auto-flow: column;
+    gap: 10px;
     height: 100%;
+    width: 100%;
     aspect-ratio: 7 / 2;
     flex-direction: column;
     flex-wrap: wrap;
@@ -60,16 +67,16 @@ body {
 .info-attribute {
     display: flex;
     position: relative;
-    width: 31%;
-    height: 41%;
     margin: 1%;
     justify-content: center;
     align-items: center;
 }
 
 #info-thumb-container {
-    height: 90%;
-    aspect-ratio: 1/1;
+    grid-area: thumb;
+    height: 100%;
+    aspect-ratio: 1 / 1;
+    justify-self: center;
 }
 
 #info-thumb {
@@ -110,7 +117,6 @@ body {
     align-items: center;
     justify-content: center;
     font-size: 1.2em;
-    /* font-weight: bold; */
     letter-spacing: 0.03em;
     overflow-x: auto;
     z-index: 1;

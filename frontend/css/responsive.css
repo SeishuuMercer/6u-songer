@@ -1,22 +1,25 @@
-@media screen and (max-width: 1200px) {
-    #song-info-container {
-        height: 25%;
-    }
+@media screen and (min-width: 1200px) {
+    #song-info-container {height: 380px;}
+    #audio-player-container {height: 140px; width: 70%;}
+    #new-song {height: 120px; font-size: 1.3em}
+
+    .info-button {font-size: 2em;}
+    .info-button:hover {font-size: 2.1em;}
+    .info-element {font-size: 1.7em;}
+
+    #audio-player-container {padding: 1.2%; font-size: 1.5em;}
+    .buttons-group > * {margin: 10px;}
+    input[type="range"] {width: 180px; transform: scaleY(1.5);}
+}
+@media screen and (min-width: 1200px) and (max-width: 1600px) {
+    #audio-player-container {height:100px;}
 }
 
 @media screen and (max-width: 992px) {
-    #song-info-container {
-        width: 90%;
-    }
-
-    .info-attribute {
-        width: 24%;
-    }
-
-    #audio-player-container {
+#audio-player-container {
         grid-template-columns: repeat(3, 1fr);
         grid-template-areas:
-            'volume slice .'
+            'volume slice   .'
             'volume buttons .';
         height: 150px;
         width: 90%;
@@ -32,9 +35,9 @@
 @media screen and (max-width: 768px) {
     #audio-player-container {
         grid-template-areas:
-            '. slice .'
+            '. slice   .'
             '. buttons .'
-            '. volume .';
+            '. volume  .';
             row-gap: 15px;
         height: 300px;
         width: 90%;
