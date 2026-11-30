@@ -255,10 +255,3 @@ export function checkNewSongLoaded() {
     }
 }
 checkNewSongLoaded();
-
-
-
-
-visualPlayer.addEventListener('click', () => {
-    disableButtons();
-})

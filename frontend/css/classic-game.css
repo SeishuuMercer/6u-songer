@@ -1,8 +1,8 @@
 /* VISUAL PLAYER (CASSETTE) */
 #visual-player {
     position: relative;
-    width: 400px;
-    height: 250px;
+    width: stretch;
+    height: 25%;
 }
 
 #cassette-container {

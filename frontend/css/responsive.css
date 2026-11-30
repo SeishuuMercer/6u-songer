@@ -1,0 +1,48 @@
+@media screen and (max-width: 1200px) {
+    #song-info-container {
+        height: 25%;
+    }
+}
+
+@media screen and (max-width: 992px) {
+    #song-info-container {
+        width: 90%;
+    }
+
+    .info-attribute {
+        width: 24%;
+    }
+
+    #audio-player-container {
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-areas:
+            'volume slice .'
+            'volume buttons .';
+        height: 150px;
+        width: 90%;
+    }
+
+    .buttons-group:nth-child(1) {grid-area: volume;}
+    .buttons-group:nth-child(2) {grid-area: slice;}
+    .buttons-group:nth-child(3) {grid-area: buttons;}
+
+    .buttons-group #mute-button {height: 50%;}
+}
+
+@media screen and (max-width: 768px) {
+    #audio-player-container {
+        grid-template-areas:
+            '. slice .'
+            '. buttons .'
+            '. volume .';
+            row-gap: 15px;
+        height: 300px;
+        width: 90%;
+    }
+
+    .buttons-group #mute-button {height: 100%;}
+}
+
+@media screen and (max-width: 576px) {
+    
+}

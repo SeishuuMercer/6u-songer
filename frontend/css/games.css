@@ -39,7 +39,9 @@ body {
 
 /* SONG INFO */
 #song-info-container {
-    height: 250px;
+    display: flex;
+    justify-content: center;
+    height: 30%;
     background-color: rgba(0, 0, 0, 0.2);
     border-radius: 1em;
     padding: 25px;
@@ -96,11 +98,6 @@ body {
     background-color: hsl(0, 0%, 35%) !important;
     color: transparent;
 }
-/* .info-button:focus {
-    width: 100%;
-    height: 100%;
-    font-size: 1.5em;
-} */
 
 .info-element {
     position: absolute;
@@ -185,23 +182,38 @@ input[type="range"]#volume-slider::before {
 }*/
 
 #audio-player-container {
-    user-select: none;
+    display: grid;
+    grid-template-areas: 'one two three';
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-evenly;
     background-color: rgba(0, 0, 0, 0.2);
     border-radius: 1em;
-    padding: 25px;
+    height: 100px;
+    padding: 1%;
+    user-select: none;
 }
-#audio-player-container > button {
+#audio-player-container > div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    margin: 0 15px;
+    padding: 1%;
+}
+#audio-player-container button {
     color: white;
     background-color: #222;
     border: 2px solid hsl(0, 0%, 65%);
     border-radius: 50%;
-    height: 50px;
+    height: 100%;
     aspect-ratio: 1/1;
-    padding: 10px;
+    padding: 4.5%;
+    margin: 1%;
     align-items: center;
     cursor: pointer;
 }
-#audio-player-container > button:disabled {
+#audio-player-container button:disabled {
     opacity: 50%;
 }
 
@@ -210,16 +222,21 @@ input[type="range"]#volume-slider::before {
     width: 40px;
 }
 
+#extra-time {
+    padding: 3% !important;
+}
+
 
 
 /* "New Song" BUTTON */
 #new-song {
-    height: 60px;
+    border-radius: 2em;
+    height: 80px;
     width: 180px;
     cursor: pointer;
     font-size: large;
     font-weight: bold;
-    background: linear-gradient(45deg, hsl(40, 60%, 90%), hsl(220, 60%, 90%));
+    background: linear-gradient(45deg, hsl(40, 100%, 90%), hsl(220, 100%, 90%));
 }
 
 
@@ -294,7 +311,3 @@ input[type="range"]#volume-slider::before {
     background: url("/static/assets/background/bg-side-2-right.webp");
     animation: 60s infinite linear bg-move-down;
 }
-
-/* background-repeat: repeat-y, repeat-y, repeat-y, repeat-y, no-repeat;
-background-position: left, left top 25vh, right top 50vh, right top 75vh, center;
-background-size: contain, contain, contain, contain, 100%; */
