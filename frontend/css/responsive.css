@@ -1,51 +1,79 @@
-@media screen and (min-width: 1200px) {
-    #song-info-container {height: 380px;}
-    #audio-player-container {height: 140px; width: 70%;}
-    #new-song {height: 120px; font-size: 1.3em}
-
-    .info-button {font-size: 2em;}
-    .info-button:hover {font-size: 2.1em;}
-    .info-element {font-size: 1.7em;}
-
-    #audio-player-container {padding: 1.2%; font-size: 1.5em;}
-    .buttons-group > * {margin: 10px;}
-    input[type="range"] {width: 180px; transform: scaleY(1.5);}
+@media screen and (orientation: portrait) {
+    #song-info-container {width: 90%;}
+    #audio-player-container {width: 90%;}
 }
-@media screen and (min-width: 1200px) and (max-width: 1600px) {
-    #audio-player-container {height:100px;}
+
+/* MAX-WIDTH */
+@media screen and (max-width: 1200px) {
+    #song-info-container {width: 900px;}
+    #audio-player-container {width: 900px;}
+
+    #audio-player-container div {height: 90%;}
 }
 
 @media screen and (max-width: 992px) {
-#audio-player-container {
+    #song-info-container {width: 750px;}
+    #audio-player-container {width: 750px;}
+
+    #audio-player-container {
         grid-template-columns: repeat(3, 1fr);
         grid-template-areas:
             'volume slice   .'
             'volume buttons .';
         height: 150px;
-        width: 90%;
     }
 
     .buttons-group:nth-child(1) {grid-area: volume;}
     .buttons-group:nth-child(2) {grid-area: slice;}
     .buttons-group:nth-child(3) {grid-area: buttons;}
 
-    .buttons-group #mute-button {height: 50%;}
+    .buttons-group #mute-button {height: 40%;}
 }
 
 @media screen and (max-width: 768px) {
-    #audio-player-container {
+    #song-info-container {width: 550px;}
+    #audio-player-container {width: 550px;}
+}
+
+@media screen and (max-width: 576px) {
+    #song-info-container {width: 450px;}
+    #audio-player-container {width: 450px;}
+
+    #info-container {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(3, 1fr);
         grid-template-areas:
-            '. slice   .'
-            '. buttons .'
-            '. volume  .';
-            row-gap: 15px;
+        'title artist'
+        'thumb thumb'
+        'album year';
+    }
+
+    #audio-player-container {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            'slice'
+            'buttons'
+            'volume';
         height: 300px;
-        width: 90%;
+    #audio-player-container > div {margin: 0;}
+    #audio-player-container button {height: 70%;}
     }
 
     .buttons-group #mute-button {height: 100%;}
 }
 
-@media screen and (max-width: 576px) {
-    
+
+
+/* MAX-HEIGHT */
+@media screen and (max-height: 1200px) {
+    #visual-player {height: 18%;}
+}
+
+@media screen and (max-height: 992px) {
+    #visual-player {height: 15%;}
+}
+
+@media screen and (max-height: 768px) {
+    #song-info-container {height: 200px;}
+    #audio-player-container {height: 100px;}
 }
