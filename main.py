@@ -70,7 +70,7 @@ def download_song(url: str):
         "format": "bestaudio/best",
         "outtmpl": str(DOWNLOAD_DIR / "%(id)s.%(ext)s"),
         "noplaylist": True,
-        "download_ranges": download_range_func(None, [(0, 60)])
+        "download_ranges": download_range_func(None, [(0, 30)])
     }
 
     with yt_dlp.YoutubeDL(options) as ydl:

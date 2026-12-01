@@ -19,7 +19,7 @@ const muteIcon = muteButton.querySelector('#mute-icon');
 let playState = 'pause';
 let muteState = 'unmute';
 export let isFullDuration = false;
-let totalDuration = 30.49;
+let totalDuration = 15.49;
 let disableableButtons = [];
 
 // Variables for when loading a new song
