@@ -53,7 +53,7 @@ async def game_start(
 # # YT-DLP
 # Download song
 @app.get("/download")
-def download_song(url: str):
+def download_song(url: str, time: int):
     # Check if the song is already downloaded in "downloads" folder
     # (Offline songs should always be in "downloads" folder)
     list_of_files = [f.stem for f in DOWNLOAD_DIR.iterdir()]
@@ -70,7 +70,8 @@ def download_song(url: str):
         "format": "bestaudio/best",
         "outtmpl": str(DOWNLOAD_DIR / "%(id)s.%(ext)s"),
         "noplaylist": True,
-        "download_ranges": download_range_func(None, [(0, 30)])
+        "download_ranges": download_range_func(None, [(0+time, 30+time)]),
+        "force_keyframes_at_cuts": True # for yt links. necessary for the start time of "download_ranges"
     }
 
     with yt_dlp.YoutubeDL(options) as ydl:

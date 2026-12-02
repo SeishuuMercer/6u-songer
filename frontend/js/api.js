@@ -26,6 +26,7 @@ export async function downloadSong(song) {
     // DOWNLOAD SONG
     const params = new URLSearchParams();
     params.append("url", song.id);
+    params.append("time", (song.time ? song.time : 0));
 
     const response = await fetch(`/download?${params}`);
     const resultSong = await response.json();
