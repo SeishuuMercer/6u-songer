@@ -44,7 +44,7 @@ const pauseAudio = () => {
 // toggles between play and pause when icon is clicked
 playButton.addEventListener('click', () => {
     if (playState === 'pause') {
-        if (audio.currentTime >= totalDuration) {audio.currentTime = 0}
+        if (audio.currentTime >= totalDuration) {audio.currentTime = 0;}
         audio.play();
         playState = 'play';
         pauseIcon.classList.remove("hidden");
